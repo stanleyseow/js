@@ -1,0 +1,2949 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Common UI Elements</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    dialog::backdrop {
+      background: rgba(0, 0, 0, 0.45);
+    }
+
+    .icon-btn svg {
+      width: 1.25rem;
+      height: 1.25rem;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900 antialiased">
+  <main class="mx-auto max-w-7xl px-6 py-8">
+    <header class="mb-6">
+      <h1 class="text-2xl font-bold tracking-tight text-gray-900">
+        Common UI Elements
+      </h1>
+      <p class="mt-1 text-sm text-gray-600">
+        Simple to complex UI elements to prompt AI agents
+      </p>
+    </header>
+
+    <section class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      <!-- 1. Primary button -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Primary button</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button"
+            class="rounded-md bg-indigo-600 px-3 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+            Save changes
+          </button>
+        </div>
+      </article>
+
+      <!-- 2. Secondary button -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Secondary button</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button"
+            class="rounded-md border border-gray-300 bg-white px-3 py-2 text-sm font-medium text-gray-700 shadow-sm transition hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+            Cancel
+          </button>
+        </div>
+      </article>
+
+      <!-- 3. Ghost button -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Ghost button</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button"
+            class="rounded-md px-3 py-2 text-sm font-medium text-indigo-600 transition hover:bg-indigo-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            Learn more
+          </button>
+        </div>
+      </article>
+
+      <!-- 4. Icon button -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Icon button</h2>
+        <div class="flex flex-1 items-center gap-2">
+          <button type="button" aria-label="Delete"
+            class="rounded-full p-2 text-gray-500 transition hover:bg-gray-100 hover:text-red-600 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button type="button"
+            class="rounded-md border border-gray-300 p-2 text-gray-600 transition hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            aria-label="Settings">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path
+                d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3h.1a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8v.1a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- 6. Text input -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Text input</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <label for="ui-name" class="mb-1 text-xs font-medium text-gray-700">Full name</label>
+          <input id="ui-name" type="text" placeholder="Jane Doe"
+            class="rounded-md border border-gray-300 px-3 py-1.5 text-sm shadow-sm placeholder:text-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+        </div>
+      </article>
+
+      <!-- 7. Search input -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Search input</h2>
+        <div class="flex flex-1 items-center">
+          <label class="relative block w-full">
+            <span class="sr-only">Search</span>
+            <svg class="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+            </svg>
+            <input type="search" placeholder="Search..."
+              class="w-full rounded-md border border-gray-300 py-1.5 pl-8 pr-3 text-sm shadow-sm placeholder:text-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+          </label>
+        </div>
+      </article>
+
+      <!-- 8. Select dropdown -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Select dropdown</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <label for="ui-role" class="mb-1 text-xs font-medium text-gray-700">Role</label>
+          <select id="ui-role"
+            class="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500">
+            <option>Student</option>
+            <option>Teacher</option>
+            <option>Admin</option>
+          </select>
+        </div>
+      </article>
+
+      <!-- 9. Checkbox -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Checkbox</h2>
+        <div class="flex flex-1 flex-col justify-center gap-2 text-sm">
+          <label class="flex items-center gap-2">
+            <input type="checkbox" checked
+              class="h-4 w-4 rounded border-gray-300 text-indigo-600 accent-indigo-600 focus:ring-indigo-500" />
+            <span>Email updates</span>
+          </label>
+          <label class="flex items-center gap-2">
+            <input type="checkbox"
+              class="h-4 w-4 rounded border-gray-300 text-indigo-600 accent-indigo-600 focus:ring-indigo-500" />
+            <span>Push notifications</span>
+          </label>
+        </div>
+      </article>
+
+      <!-- 10. Radio group -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Radio group</h2>
+        <fieldset class="flex flex-1 flex-col justify-center gap-2 text-sm">
+          <legend class="sr-only">Plan</legend>
+          <label class="flex items-center gap-2">
+            <input type="radio" name="ui-plan" checked
+              class="h-4 w-4 border-gray-300 text-indigo-600 accent-indigo-600 focus:ring-indigo-500" />
+            <span>Free</span>
+          </label>
+          <label class="flex items-center gap-2">
+            <input type="radio" name="ui-plan"
+              class="h-4 w-4 border-gray-300 text-indigo-600 accent-indigo-600 focus:ring-indigo-500" />
+            <span>Pro</span>
+          </label>
+        </fieldset>
+      </article>
+
+      <!-- 11. Toggle switch -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Toggle switch</h2>
+        <div class="flex flex-1 items-center gap-3">
+          <label class="relative inline-flex cursor-pointer items-center">
+            <input type="checkbox" class="peer sr-only" checked />
+            <span
+              class="h-6 w-11 rounded-full bg-gray-200 transition peer-checked:bg-indigo-600 peer-focus-visible:ring-2 peer-focus-visible:ring-indigo-500 peer-focus-visible:ring-offset-2"></span>
+            <span
+              class="absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition peer-checked:translate-x-5"></span>
+          </label>
+          <span class="text-sm text-gray-700">Notifications</span>
+        </div>
+      </article>
+
+      <!-- 12. Range slider -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Range slider</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <input type="range" min="0" max="100" value="60" class="w-full accent-indigo-600" aria-label="Volume" />
+          <div class="mt-1 flex justify-between text-[11px] text-gray-500">
+            <span>0</span>
+            <span>100</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 13. Textarea -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Textarea</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <label for="ui-message" class="mb-1 text-xs font-medium text-gray-700">Message</label>
+          <textarea id="ui-message" rows="3" placeholder="Write a message..."
+            class="resize-none rounded-md border border-gray-300 px-3 py-1.5 text-sm shadow-sm placeholder:text-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500"></textarea>
+        </div>
+      </article>
+
+      <!-- 14. File upload -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">File upload</h2>
+        <div class="flex flex-1 items-center">
+          <input type="file"
+            class="block w-full text-xs text-gray-600 file:mr-3 file:rounded-md file:border-0 file:bg-indigo-50 file:px-3 file:py-1.5 file:text-xs file:font-medium file:text-indigo-700 hover:file:bg-indigo-100" />
+        </div>
+      </article>
+
+      <!-- 15. Progress bar -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Progress bar</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <div class="mb-1 flex justify-between text-xs text-gray-600">
+            <span>Uploading</span>
+            <span>70%</span>
+          </div>
+          <div class="h-2 w-full overflow-hidden rounded-full bg-gray-200" role="progressbar" aria-valuenow="70"
+            aria-valuemin="0" aria-valuemax="100">
+            <div class="h-full w-[70%] rounded-full bg-indigo-600"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 16. Spinner -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Spinner</h2>
+        <div class="flex flex-1 items-center gap-3">
+          <svg class="h-6 w-6 animate-spin text-indigo-600" viewBox="0 0 24 24" fill="none" aria-label="Loading">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" />
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 0 1 8-8V0C5.4 0 0 5.4 0 12h4z" />
+          </svg>
+          <span class="text-sm text-gray-600">Loading...</span>
+        </div>
+      </article>
+
+      <!-- 17. Alert -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Alert</h2>
+        <div class="flex flex-1 items-center">
+          <div class="flex w-full gap-2 rounded-md border border-amber-200 bg-amber-50 p-2.5 text-xs text-amber-800"
+            role="alert">
+            <svg class="mt-0.5 h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div>
+              <p class="font-semibold">Heads up</p>
+              <p>Your session expires soon.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 18. Toast -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Toast</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="showToast()"
+            class="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 shadow-sm hover:bg-gray-50">
+            Show toast
+          </button>
+        </div>
+      </article>
+
+      <!-- 20. Avatar -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Avatar</h2>
+        <div class="flex flex-1 items-center gap-3">
+          <span
+            class="relative inline-flex h-10 w-10 items-center justify-center rounded-full bg-indigo-100 text-sm font-semibold text-indigo-700">
+            JD
+            <span class="absolute bottom-0 right-0 h-2.5 w-2.5 rounded-full border-2 border-white bg-green-500"></span>
+          </span>
+          <span
+            class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-gray-200 text-sm font-medium text-gray-600">
+            AM
+          </span>
+        </div>
+      </article>
+
+      <!-- 21. Card -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Card</h2>
+        <div class="flex flex-1 items-center">
+          <div class="w-full rounded-md border border-gray-200 bg-gray-50 p-3">
+            <p class="text-xs font-semibold text-gray-900">Project title</p>
+            <p class="mt-1 text-[11px] leading-relaxed text-gray-600">
+              A compact card with text and an action.
+            </p>
+            <button type="button" class="mt-2 text-[11px] font-medium text-indigo-600 hover:text-indigo-500">
+              View details →
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 22. Tabs -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Tabs</h2>
+        <div class="flex flex-1 flex-col justify-center" data-tabs>
+          <div class="flex gap-1 border-b border-gray-200" role="tablist">
+            <button type="button" role="tab" aria-selected="true" data-tab="1"
+              class="tab-btn border-b-2 border-indigo-600 px-2 pb-1.5 text-xs font-medium text-indigo-600">
+              Overview
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-tab="2"
+              class="tab-btn border-b-2 border-transparent px-2 pb-1.5 text-xs font-medium text-gray-500 hover:text-gray-700">
+              Details
+            </button>
+          </div>
+          <div role="tabpanel" data-panel="1" class="pt-2 text-xs text-gray-600">
+            General overview content.
+          </div>
+          <div role="tabpanel" data-panel="2" class="hidden pt-2 text-xs text-gray-600">
+            Additional details here.
+          </div>
+        </div>
+      </article>
+
+      <!-- 23. Accordion -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Accordion</h2>
+        <div class="flex flex-1 flex-col justify-center divide-y divide-gray-200 rounded-md border border-gray-200">
+          <details open class="group px-2.5 py-1.5">
+            <summary
+              class="flex cursor-pointer list-none items-center justify-between text-xs font-medium text-gray-800">
+              What is Tailwind?
+              <span class="ml-2 text-gray-400 transition group-open:rotate-180">▾</span>
+            </summary>
+            <p class="pt-1 text-[11px] text-gray-600">A utility-first CSS framework.</p>
+          </details>
+          <details class="group px-2.5 py-1.5">
+            <summary
+              class="flex cursor-pointer list-none items-center justify-between text-xs font-medium text-gray-800">
+              Is it free?
+              <span class="ml-2 text-gray-400 transition group-open:rotate-180">▾</span>
+            </summary>
+            <p class="pt-1 text-[11px] text-gray-600">Yes, it is open source.</p>
+          </details>
+        </div>
+      </article>
+
+      <!-- 24. Pagination -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Pagination</h2>
+        <nav class="flex flex-1 items-center" aria-label="Pagination">
+          <ul class="flex items-center gap-1 text-xs">
+            <li>
+              <button type="button" class="rounded-md px-2 py-1 text-gray-500 hover:bg-gray-100"
+                aria-label="Previous page">‹</button>
+            </li>
+            <li>
+              <button type="button" aria-current="page"
+                class="rounded-md bg-indigo-600 px-2.5 py-1 font-medium text-white">1</button>
+            </li>
+            <li>
+              <button type="button" class="rounded-md px-2.5 py-1 text-gray-600 hover:bg-gray-100">2</button>
+            </li>
+            <li>
+              <button type="button" class="rounded-md px-2.5 py-1 text-gray-600 hover:bg-gray-100">3</button>
+            </li>
+            <li>
+              <button type="button" class="rounded-md px-2 py-1 text-gray-500 hover:bg-gray-100"
+                aria-label="Next page">›</button>
+            </li>
+          </ul>
+        </nav>
+      </article>
+
+      <!-- 25. Modal dialog -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Modal dialog</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="document.getElementById('ui-modal').showModal()"
+            class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-indigo-500">
+            Open modal
+          </button>
+        </div>
+      </article>
+
+      <!-- 26. Hamburger menu -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Hamburger menu</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle="ui-hamburger-menu"
+            class="rounded-md border border-gray-300 p-2 text-gray-600 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+            </svg>
+          </button>
+          <div id="ui-hamburger-menu" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-36 rounded-md border border-gray-200 bg-white p-1 shadow-lg">
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">Home</a>
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">Projects</a>
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">About</a>
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">Contact</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 27. Kebab menu -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Kebab menu</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-label="More actions" aria-expanded="false" data-menu-toggle="ui-kebab-menu"
+            class="rounded-full p-2 text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="5" r="1.6" />
+              <circle cx="12" cy="12" r="1.6" />
+              <circle cx="12" cy="19" r="1.6" />
+            </svg>
+          </button>
+          <div id="ui-kebab-menu" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-32 rounded-md border border-gray-200 bg-white p-1 shadow-lg">
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Edit</button>
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Duplicate</button>
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-red-600 hover:bg-red-50">Delete</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Meatball menu -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Meatball menu</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-label="More options" aria-expanded="false" data-menu-toggle="ui-meatball-menu"
+            class="rounded-full p-2 text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="5" cy="12" r="1.6" />
+              <circle cx="12" cy="12" r="1.6" />
+              <circle cx="19" cy="12" r="1.6" />
+            </svg>
+          </button>
+          <div id="ui-meatball-menu" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-32 rounded-md border border-gray-200 bg-white p-1 shadow-lg">
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Edit</button>
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Share</button>
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-red-600 hover:bg-red-50">Delete</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 28. Dropdown menu -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Dropdown menu</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-expanded="false" data-menu-toggle="ui-dropdown-menu"
+            class="inline-flex items-center gap-1 rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            Options
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div id="ui-dropdown-menu" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-36 rounded-md border border-gray-200 bg-white p-1 shadow-lg">
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">Profile</a>
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">Settings</a>
+            <div class="my-1 border-t border-gray-100"></div>
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">Sign out</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 29. Breadcrumbs -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Breadcrumbs</h2>
+        <nav class="flex flex-1 items-center" aria-label="Breadcrumb">
+          <ol class="flex flex-wrap items-center gap-1 text-xs text-gray-500">
+            <li><a href="#" class="hover:text-indigo-600">Home</a></li>
+            <li aria-hidden="true" class="text-gray-300">/</li>
+            <li><a href="#" class="hover:text-indigo-600">Projects</a></li>
+            <li aria-hidden="true" class="text-gray-300">/</li>
+            <li aria-current="page" class="font-medium text-gray-900">Current</li>
+          </ol>
+        </nav>
+      </article>
+
+      <!-- Avatar menu -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Avatar menu</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-label="Open account menu" aria-expanded="false" data-menu-toggle="ui-avatar-menu"
+            class="inline-flex items-center gap-1 rounded-full p-0.5 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <span
+              class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-indigo-100 text-[10px] font-semibold text-indigo-700">JD</span>
+            <svg class="h-3.5 w-3.5 text-gray-500" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div id="ui-avatar-menu" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-36 rounded-md border border-gray-200 bg-white p-1 shadow-lg">
+            <div class="border-b border-gray-100 px-2 py-1.5 text-[10px] text-gray-500">jane@example.com</div>
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">Profile</a>
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">Settings</a>
+            <a href="#" class="block rounded px-2 py-1 text-xs text-gray-700 hover:bg-gray-100">Sign out</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Notification menu -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Notification menu</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-label="Open notifications" aria-expanded="false"
+            data-menu-toggle="ui-notification-menu"
+            class="relative rounded-full p-2 text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            <span class="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-red-500 ring-2 ring-white"></span>
+          </button>
+          <div id="ui-notification-menu" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-48 rounded-md border border-gray-200 bg-white shadow-lg">
+            <p class="border-b border-gray-100 px-2.5 py-1.5 text-[11px] font-semibold text-gray-700">Notifications</p>
+            <div class="divide-y divide-gray-100">
+              <div class="px-2.5 py-1.5 text-[11px]">
+                <p class="font-medium text-gray-800">New comment</p>
+                <p class="text-[10px] text-gray-500">Alex replied to your post</p>
+              </div>
+              <div class="px-2.5 py-1.5 text-[11px]">
+                <p class="font-medium text-gray-800">Deployment ready</p>
+                <p class="text-[10px] text-gray-500">5 minutes ago</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Share menu -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Share menu</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-expanded="false" data-menu-toggle="ui-share-menu"
+            class="inline-flex items-center gap-1.5 rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="18" cy="5" r="3" />
+              <circle cx="6" cy="12" r="3" />
+              <circle cx="18" cy="19" r="3" />
+              <path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4" />
+            </svg>
+            Share
+          </button>
+          <div id="ui-share-menu" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-32 rounded-md border border-gray-200 bg-white p-1 shadow-lg">
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Copy
+              link</button>
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Email</button>
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Embed</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Sort menu -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Sort menu</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-expanded="false" data-menu-toggle="ui-sort-menu"
+            class="inline-flex items-center gap-1 rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            Sort: Newest
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div id="ui-sort-menu" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-32 rounded-md border border-gray-200 bg-white p-1 shadow-lg">
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs font-medium text-indigo-600 hover:bg-gray-100">Newest</button>
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Oldest</button>
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Most
+              viewed</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 30. Skeleton loader -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Skeleton loader</h2>
+        <div class="flex flex-1 animate-pulse items-center gap-3" aria-hidden="true">
+          <div class="h-10 w-10 shrink-0 rounded-full bg-gray-200"></div>
+          <div class="flex w-full flex-col gap-2">
+            <div class="h-2.5 w-3/4 rounded bg-gray-200"></div>
+            <div class="h-2.5 w-1/2 rounded bg-gray-200"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 31. Segmented control -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Segmented control</h2>
+        <div class="flex flex-1 items-center">
+          <div class="inline-flex w-full rounded-lg bg-gray-100 p-0.5 text-xs font-medium" role="group"
+            data-segment-group>
+            <button type="button" data-segment
+              class="flex-1 rounded-md bg-white px-2 py-1 text-gray-900 shadow-sm">Day</button>
+            <button type="button" data-segment class="flex-1 rounded-md px-2 py-1 text-gray-600">Week</button>
+            <button type="button" data-segment class="flex-1 rounded-md px-2 py-1 text-gray-600">Month</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 32. Number input -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Number input</h2>
+        <div class="flex flex-1 items-center">
+          <div class="inline-flex items-center overflow-hidden rounded-md border border-gray-300 shadow-sm">
+            <button type="button" aria-label="Decrease" onclick="stepNumber(this, -1)"
+              class="px-2.5 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100">
+              −
+            </button>
+            <input type="number" value="1" min="1" max="99" aria-label="Quantity"
+              class="w-12 border-x border-gray-300 px-1 py-1.5 text-center text-sm focus:outline-none" />
+            <button type="button" aria-label="Increase" onclick="stepNumber(this, 1)"
+              class="px-2.5 py-1.5 text-sm font-medium text-gray-600 hover:bg-gray-100">
+              +
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 19. Tooltip -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Tooltip</h2>
+        <div class="flex flex-1 items-center">
+          <span class="group relative inline-block">
+            <button type="button"
+              class="rounded-md border border-gray-300 px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-50">
+              Hover me
+            </button>
+            <span role="tooltip"
+              class="pointer-events-none absolute bottom-full left-1/2 z-10 mb-2 -translate-x-1/2 whitespace-nowrap rounded bg-gray-900 px-2 py-1 text-[11px] text-white opacity-0 transition group-hover:opacity-100">
+              Helpful tooltip
+            </span>
+          </span>
+        </div>
+      </article>
+
+      <!-- 33. Popover -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Popover</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-expanded="false" data-menu-toggle="ui-popover-panel"
+            class="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 shadow-sm hover:bg-gray-50">
+            Show popover
+          </button>
+          <div id="ui-popover-panel" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-48 rounded-md border border-gray-200 bg-white p-3 text-xs text-gray-600 shadow-lg">
+            <p class="font-semibold text-gray-900">Popover title</p>
+            <p class="mt-1">A floating panel with extra context or controls.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 34. Table -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Table</h2>
+        <div class="flex flex-1 items-center">
+          <div class="w-full overflow-hidden rounded-md border border-gray-200">
+            <table class="w-full text-left text-[11px]">
+              <thead class="bg-gray-50 text-gray-600">
+                <tr>
+                  <th scope="col" class="px-2 py-1.5 font-medium">Name</th>
+                  <th scope="col" class="px-2 py-1.5 font-medium">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200">
+                <tr>
+                  <td class="px-2 py-1.5 text-gray-800">Alex</td>
+                  <td class="px-2 py-1.5"><span
+                      class="rounded-full bg-green-100 px-1.5 py-0.5 text-[10px] font-medium text-green-800">Active</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-2 py-1.5 text-gray-800">Sam</td>
+                  <td class="px-2 py-1.5"><span
+                      class="rounded-full bg-gray-100 px-1.5 py-0.5 text-[10px] font-medium text-gray-700">Away</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <!-- Modal popup -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Modal popup</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="document.getElementById('ui-modal-popup').showModal()"
+            class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-indigo-500">
+            Open popup
+          </button>
+        </div>
+      </article>
+
+      <!-- 35. Sidebar drawer -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Sidebar drawer</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="toggleDrawer(true)"
+            class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-indigo-500">
+            Open drawer
+          </button>
+        </div>
+      </article>
+
+      <!-- Form drawer -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Form drawer</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="toggleFormDrawer(true)"
+            class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-indigo-500">
+            Open form
+          </button>
+        </div>
+      </article>
+
+      <!-- Cart drawer -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Cart drawer</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="toggleCartDrawer(true)"
+            class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-indigo-500">
+            Open cart
+          </button>
+        </div>
+      </article>
+
+      <!-- Alert dialog -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Alert dialog</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="document.getElementById('ui-alert-dialog').showModal()"
+            class="rounded-md border border-red-300 bg-white px-3 py-1.5 text-xs font-medium text-red-600 shadow-sm hover:bg-red-50">
+            Delete item
+          </button>
+        </div>
+      </article>
+
+      <!-- Image lightbox -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Image lightbox</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="document.getElementById('ui-lightbox').showModal()"
+            class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-indigo-500">
+            View image
+          </button>
+        </div>
+      </article>
+
+      <!-- Cookie consent banner -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Cookie consent</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="toggleCookieBanner(true)"
+            class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-indigo-500">
+            Show banner
+          </button>
+        </div>
+      </article>
+
+      <!-- 36. Big number -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Big number</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <p class="text-3xl font-bold tracking-tight text-gray-900">24,592</p>
+          <p class="mt-1 text-xs text-gray-500">Total visitors</p>
+        </div>
+      </article>
+
+      <!-- 37. Stat card -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Stat card</h2>
+        <div class="flex flex-1 flex-col justify-center rounded-md border border-gray-200 bg-gray-50 p-3">
+          <p class="text-xs font-medium text-gray-500">Monthly revenue</p>
+          <div class="mt-1 flex items-end gap-2">
+            <p class="text-2xl font-bold tracking-tight text-gray-900">$48.2k</p>
+            <span
+              class="mb-1 inline-flex items-center rounded-full bg-green-100 px-1.5 py-0.5 text-[10px] font-medium text-green-800">↑
+              12.5%</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 38. Dashboard cards -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Dashboard cards</h2>
+        <div class="grid flex-1 grid-cols-2 content-center gap-2">
+          <div class="rounded-md border border-gray-200 bg-white p-2 shadow-sm">
+            <p class="text-[10px] text-gray-500">Orders</p>
+            <p class="text-lg font-bold text-gray-900">1,204</p>
+          </div>
+          <div class="rounded-md border border-gray-200 bg-white p-2 shadow-sm">
+            <p class="text-[10px] text-gray-500">Sales</p>
+            <p class="text-lg font-bold text-gray-900">$8.9k</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 39. Solid badges -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Solid badges</h2>
+        <div class="flex flex-1 flex-wrap items-center gap-2">
+          <span
+            class="inline-flex items-center rounded-full bg-indigo-600 px-2.5 py-0.5 text-xs font-medium text-white">Info</span>
+          <span
+            class="inline-flex items-center rounded-full bg-green-600 px-2.5 py-0.5 text-xs font-medium text-white">Success</span>
+          <span
+            class="inline-flex items-center rounded-full bg-red-600 px-2.5 py-0.5 text-xs font-medium text-white">Error</span>
+        </div>
+      </article>
+
+      <!-- 40. Outline badges -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Outline badges</h2>
+        <div class="flex flex-1 flex-wrap items-center gap-2">
+          <span
+            class="inline-flex items-center rounded-full border border-indigo-600 px-2.5 py-0.5 text-xs font-medium text-indigo-700">Info</span>
+          <span
+            class="inline-flex items-center rounded-full border border-green-600 px-2.5 py-0.5 text-xs font-medium text-green-700">Success</span>
+          <span
+            class="inline-flex items-center rounded-full border border-red-600 px-2.5 py-0.5 text-xs font-medium text-red-700">Error</span>
+        </div>
+      </article>
+
+      <!-- Soft badges -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Soft badges</h2>
+        <div class="flex flex-1 flex-wrap items-center gap-2">
+          <span
+            class="inline-flex items-center rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">New</span>
+          <span
+            class="inline-flex items-center rounded-full bg-green-50 px-2.5 py-0.5 text-xs font-medium text-green-700">Active</span>
+          <span
+            class="inline-flex items-center rounded-full bg-red-50 px-2.5 py-0.5 text-xs font-medium text-red-700">Error</span>
+        </div>
+      </article>
+
+      <!-- Dot status badges -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Dot status badges</h2>
+        <div class="flex flex-1 flex-col justify-center gap-2 text-xs">
+          <span class="flex items-center gap-1.5 text-gray-700">
+            <span class="h-2 w-2 rounded-full bg-green-500"></span>Online
+          </span>
+          <span class="flex items-center gap-1.5 text-gray-700">
+            <span class="h-2 w-2 rounded-full bg-amber-400"></span>Away
+          </span>
+          <span class="flex items-center gap-1.5 text-gray-500">
+            <span class="h-2 w-2 rounded-full bg-gray-300"></span>Offline
+          </span>
+        </div>
+      </article>
+
+      <!-- Count badges -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Count badges</h2>
+        <div class="flex flex-1 items-center gap-4">
+          <span class="relative inline-flex">
+            <button type="button" aria-label="Notifications, 3 unread"
+              class="rounded-full border border-gray-200 p-2 text-gray-600 hover:bg-gray-50">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <span
+              class="absolute -right-1 -top-1 inline-flex h-4 min-w-4 items-center justify-center rounded-full bg-red-500 px-1 text-[9px] font-bold text-white">3</span>
+          </span>
+          <span class="relative inline-flex">
+            <span
+              class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-indigo-100 text-[10px] font-semibold text-indigo-700">JD</span>
+            <span
+              class="absolute -right-1 -top-1 inline-flex h-4 items-center justify-center rounded-full bg-green-500 px-1 text-[9px] font-bold text-white">9+</span>
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-full bg-gray-900 px-2 py-0.5 text-[10px] font-medium text-white">
+            Inbox <span class="rounded-full bg-white/20 px-1">12</span>
+          </span>
+        </div>
+      </article>
+
+      <!-- Icon badges -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Icon badges</h2>
+        <div class="flex flex-1 flex-wrap content-center items-center gap-2">
+          <span
+            class="inline-flex items-center gap-1 rounded-full bg-sky-50 px-2.5 py-0.5 text-xs font-medium text-sky-700">
+            <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <path d="m5 12 5 5L20 7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            Verified
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-full bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-gray-700">
+            <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <rect x="5" y="11" width="14" height="9" rx="2" />
+              <path d="M8 11V8a4 4 0 0 1 8 0v3" stroke-linecap="round" />
+            </svg>
+            Private
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-medium text-amber-700">
+            <svg class="h-3 w-3 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9L12 2.5z" />
+            </svg>
+            Featured
+          </span>
+        </div>
+      </article>
+
+      <!-- Gradient badges -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Gradient badges</h2>
+        <div class="flex flex-1 flex-wrap content-center items-center gap-2">
+          <span
+            class="inline-flex items-center rounded-full bg-gradient-to-r from-indigo-500 to-purple-500 px-2.5 py-0.5 text-xs font-medium text-white">Pro</span>
+          <span
+            class="inline-flex items-center rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 px-2.5 py-0.5 text-xs font-medium text-white">Live</span>
+          <span
+            class="inline-flex items-center rounded-full bg-gradient-to-r from-amber-400 to-orange-500 px-2.5 py-0.5 text-xs font-medium text-white">Hot</span>
+        </div>
+      </article>
+
+      <!-- 51. Password input -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Password input</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <label for="ui-password" class="mb-1 text-xs font-medium text-gray-700">Password</label>
+          <div class="relative">
+            <input id="ui-password" type="password" value="secret123"
+              class="w-full rounded-md border border-gray-300 py-1.5 pl-3 pr-12 text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+            <button type="button" onclick="togglePassword(this)" aria-label="Show password"
+              class="absolute right-2 top-1/2 -translate-y-1/2 rounded px-1 text-[11px] font-medium text-gray-500 hover:text-gray-700">
+              Show
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 52. Input with error -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Input with error</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <label for="ui-email-error" class="mb-1 text-xs font-medium text-gray-700">Email</label>
+          <input id="ui-email-error" type="email" value="jane@" aria-invalid="true"
+            aria-describedby="ui-email-error-msg"
+            class="rounded-md border border-red-500 px-3 py-1.5 text-sm shadow-sm focus:border-red-500 focus:outline-none focus:ring-1 focus:ring-red-500" />
+          <p id="ui-email-error-msg" class="mt-1 flex items-center gap-1 text-[11px] text-red-600">
+            <svg class="h-3 w-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 8v5M12 16h.01" stroke-linecap="round" />
+            </svg>
+            Please enter a valid email address.
+          </p>
+        </div>
+      </article>
+
+      <!-- 53. Floating label input -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Floating label input</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <div class="relative">
+            <input id="ui-floating" type="text" placeholder=" "
+              class="peer block w-full rounded-md border border-gray-300 px-3 pb-1.5 pt-4 text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+            <label for="ui-floating"
+              class="pointer-events-none absolute left-2.5 top-1.5 text-[10px] text-gray-500 transition-all peer-placeholder-shown:top-1/2 peer-placeholder-shown:-translate-y-1/2 peer-placeholder-shown:text-xs peer-focus:top-1.5 peer-focus:translate-y-0 peer-focus:text-[10px] peer-focus:text-indigo-600">
+              Email address
+            </label>
+          </div>
+        </div>
+      </article>
+
+      <!-- 54. OTP input -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">OTP / PIN input</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <div class="flex gap-1.5" role="group" aria-label="One-time code">
+            <input type="text" inputmode="numeric" maxlength="1" value="4" aria-label="Digit 1" oninput="otpNext(this)"
+              class="h-9 w-9 rounded-md border border-gray-300 text-center text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+            <input type="text" inputmode="numeric" maxlength="1" value="8" aria-label="Digit 2" oninput="otpNext(this)"
+              class="h-9 w-9 rounded-md border border-gray-300 text-center text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+            <input type="text" inputmode="numeric" maxlength="1" value="2" aria-label="Digit 3" oninput="otpNext(this)"
+              class="h-9 w-9 rounded-md border border-gray-300 text-center text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+            <input type="text" inputmode="numeric" maxlength="1" value="1" aria-label="Digit 4" oninput="otpNext(this)"
+              class="h-9 w-9 rounded-md border border-gray-300 text-center text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+          </div>
+          <p class="mt-2 text-[10px] text-gray-500">Enter the 4-digit code sent to you.</p>
+        </div>
+      </article>
+
+      <!-- 55. Rating stars -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Rating stars</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <div class="flex items-center gap-1" data-rating role="group" aria-label="Rating">
+            <button type="button" aria-label="1 star" onclick="setRating(this)"
+              class="text-amber-400 transition hover:scale-110">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9L12 2.5z" />
+              </svg>
+            </button>
+            <button type="button" aria-label="2 stars" onclick="setRating(this)"
+              class="text-amber-400 transition hover:scale-110">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9L12 2.5z" />
+              </svg>
+            </button>
+            <button type="button" aria-label="3 stars" onclick="setRating(this)"
+              class="text-amber-400 transition hover:scale-110">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9L12 2.5z" />
+              </svg>
+            </button>
+            <button type="button" aria-label="4 stars" onclick="setRating(this)"
+              class="text-amber-400 transition hover:scale-110">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9L12 2.5z" />
+              </svg>
+            </button>
+            <button type="button" aria-label="5 stars" onclick="setRating(this)"
+              class="text-gray-300 transition hover:scale-110">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9L12 2.5z" />
+              </svg>
+            </button>
+          </div>
+          <p class="mt-1 text-[11px] text-gray-500">4.0 out of 5</p>
+        </div>
+      </article>
+
+      <!-- 56. Removable chips -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Removable chips</h2>
+        <div class="flex flex-1 flex-wrap content-center items-center gap-2">
+          <span
+            class="inline-flex items-center gap-1 rounded-full bg-indigo-50 py-0.5 pl-2.5 pr-1 text-xs font-medium text-indigo-700">
+            Design
+            <button type="button" aria-label="Remove Design" onclick="this.parentElement.remove()"
+              class="rounded-full p-0.5 hover:bg-indigo-200">×</button>
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-full bg-emerald-50 py-0.5 pl-2.5 pr-1 text-xs font-medium text-emerald-700">
+            Coding
+            <button type="button" aria-label="Remove Coding" onclick="this.parentElement.remove()"
+              class="rounded-full p-0.5 hover:bg-emerald-200">×</button>
+          </span>
+          <span
+            class="inline-flex items-center gap-1 rounded-full bg-amber-50 py-0.5 pl-2.5 pr-1 text-xs font-medium text-amber-700">
+            Music
+            <button type="button" aria-label="Remove Music" onclick="this.parentElement.remove()"
+              class="rounded-full p-0.5 hover:bg-amber-200">×</button>
+          </span>
+        </div>
+      </article>
+
+      <!-- 57. Split button -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Split button</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <div class="inline-flex rounded-md shadow-sm">
+            <button type="button"
+              class="rounded-l-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              Publish
+            </button>
+            <button type="button" aria-label="More publish options" aria-expanded="false"
+              data-menu-toggle="ui-split-menu"
+              class="rounded-r-md border-l border-indigo-500 bg-indigo-600 px-1.5 py-1.5 text-white hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+          <div id="ui-split-menu" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-32 rounded-md border border-gray-200 bg-white p-1 shadow-lg">
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Publish
+              now</button>
+            <button type="button"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Schedule</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 58. Button group -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Button group</h2>
+        <div class="flex flex-1 items-center">
+          <div class="inline-flex overflow-hidden rounded-md border border-gray-300 shadow-sm text-xs font-medium"
+            role="group" data-button-group>
+            <button type="button" class="bg-indigo-600 px-2.5 py-1.5 text-white">Left</button>
+            <button type="button"
+              class="border-l border-gray-300 bg-white px-2.5 py-1.5 text-gray-700 hover:bg-gray-50">Center</button>
+            <button type="button"
+              class="border-l border-gray-300 bg-white px-2.5 py-1.5 text-gray-700 hover:bg-gray-50">Right</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 59. Floating action button -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Floating action button</h2>
+        <div class="flex flex-1 items-center justify-center">
+          <button type="button" aria-label="Add item"
+            class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-indigo-600 text-white shadow-lg transition hover:bg-indigo-500 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- 60. Copy button -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Copy button</h2>
+        <div class="flex flex-1 items-center gap-2">
+          <code class="flex-1 truncate rounded-md bg-gray-100 px-2.5 py-1.5 text-xs text-gray-700">npm install ui</code>
+          <button type="button" onclick="copyDemo(this)"
+            class="rounded-md border border-gray-300 bg-white px-2.5 py-1.5 text-xs font-medium text-gray-700 shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            Copy
+          </button>
+        </div>
+      </article>
+
+      <!-- 61. Top navbar -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Top navbar</h2>
+        <div class="flex flex-1 items-center">
+          <nav class="flex w-full items-center justify-between rounded-md border border-gray-200 bg-gray-50 px-3 py-2"
+            aria-label="Demo navbar">
+            <span class="text-xs font-bold text-indigo-600">Site</span>
+            <span class="flex items-center gap-2 text-[11px] text-gray-600">
+              <a href="#" class="font-medium text-gray-900">Home</a>
+              <a href="#" class="hover:text-indigo-600">About</a>
+              <span
+                class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-indigo-100 text-[9px] font-semibold text-indigo-700">JD</span>
+            </span>
+          </nav>
+        </div>
+      </article>
+
+      <!-- 62. Steps / wizard -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Steps / wizard</h2>
+        <ol class="flex flex-1 items-center" aria-label="Checkout steps">
+          <li class="flex flex-1 items-center">
+            <span
+              class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-[10px] font-semibold text-white">✓</span>
+            <span class="ml-1 h-0.5 flex-1 bg-indigo-600"></span>
+          </li>
+          <li class="flex items-center">
+            <span
+              class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-indigo-600 bg-white text-[10px] font-semibold text-indigo-600">2</span>
+            <span class="ml-2 text-[11px] font-medium text-indigo-600">Pay</span>
+          </li>
+          <li class="ml-2 flex flex-1 items-center">
+            <span class="ml-2 h-0.5 flex-1 bg-gray-200"></span>
+            <span
+              class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-gray-300 bg-white text-[10px] font-medium text-gray-400">3</span>
+          </li>
+        </ol>
+        <div class="mt-1 flex justify-between text-[10px] text-gray-400">
+          <span>Order</span>
+          <span>Pay</span>
+          <span>Done</span>
+        </div>
+      </article>
+
+      <!-- 63. List group -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">List group</h2>
+        <ul class="flex-1 divide-y divide-gray-200 overflow-hidden rounded-md border border-gray-200 text-xs">
+          <li><a href="#" class="block bg-indigo-50 px-3 py-2 font-medium text-indigo-700">Inbox <span
+                class="float-right rounded-full bg-indigo-600 px-1.5 text-[10px] text-white">3</span></a></li>
+          <li><a href="#" class="block px-3 py-2 text-gray-700 hover:bg-gray-50">Starred</a></li>
+          <li><a href="#" class="block px-3 py-2 text-gray-700 hover:bg-gray-50">Sent</a></li>
+        </ul>
+      </article>
+
+      <!-- 64. Timeline -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Timeline</h2>
+        <ol class="flex flex-1 flex-col justify-center gap-3 border-l border-gray-200 pl-4 text-xs">
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1 h-2.5 w-2.5 rounded-full bg-indigo-600 ring-2 ring-white"></span>
+            <p class="font-medium text-gray-900">Order placed</p>
+            <p class="text-[10px] text-gray-500">09:00 AM</p>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1 h-2.5 w-2.5 rounded-full bg-indigo-600 ring-2 ring-white"></span>
+            <p class="font-medium text-gray-900">Shipped</p>
+            <p class="text-[10px] text-gray-500">11:30 AM</p>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[21px] top-1 h-2.5 w-2.5 rounded-full bg-gray-300 ring-2 ring-white"></span>
+            <p class="font-medium text-gray-500">Delivered</p>
+            <p class="text-[10px] text-gray-400">Pending</p>
+          </li>
+        </ol>
+      </article>
+
+      <!-- 65. Empty state -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Empty state</h2>
+        <div class="flex flex-1 flex-col items-center justify-center text-center">
+          <span class="mb-2 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gray-100 text-gray-400">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9zM3 7.5l9 4.5m0 0 9-4.5M12 12v9" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+          <p class="text-xs font-medium text-gray-900">No projects yet</p>
+          <p class="mt-0.5 text-[10px] text-gray-500">Create your first project to get started.</p>
+          <button type="button"
+            class="mt-2 rounded-md bg-indigo-600 px-2.5 py-1 text-[11px] font-medium text-white hover:bg-indigo-500">Create
+            project</button>
+        </div>
+      </article>
+
+      <!-- 66. Date picker -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Date picker</h2>
+        <div class="flex flex-1 flex-col justify-center">
+          <label for="ui-date" class="mb-1 text-xs font-medium text-gray-700">Due date</label>
+          <input id="ui-date" type="date" value="2026-12-23"
+            class="rounded-md border border-gray-300 px-3 py-1.5 text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+        </div>
+      </article>
+
+      <!-- 67. Popconfirm -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Popconfirm</h2>
+        <div class="relative flex flex-1 items-start" data-menu-root>
+          <button type="button" aria-expanded="false" data-menu-toggle="ui-popconfirm"
+            class="rounded-md border border-red-300 bg-white px-3 py-1.5 text-xs font-medium text-red-600 shadow-sm hover:bg-red-50">
+            Delete
+          </button>
+          <div id="ui-popconfirm" data-menu
+            class="absolute left-0 top-full z-20 mt-2 hidden w-48 rounded-md border border-gray-200 bg-white p-2.5 shadow-lg">
+            <p class="text-xs text-gray-700">Delete this item?</p>
+            <div class="mt-2 flex justify-end gap-1.5">
+              <button type="button" onclick="closeMenus()"
+                class="rounded border border-gray-300 px-2 py-0.5 text-[11px] text-gray-600 hover:bg-gray-50">Cancel</button>
+              <button type="button" onclick="closeMenus()"
+                class="rounded bg-red-600 px-2 py-0.5 text-[11px] font-medium text-white hover:bg-red-500">Confirm</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 68. Context menu -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Context menu</h2>
+        <div
+          class="relative flex flex-1 select-none items-center justify-center rounded-md border border-dashed border-gray-300 bg-gray-50 p-3 text-center text-[11px] text-gray-500"
+          data-menu-root oncontextmenu="showContextMenu(event, this)">
+          Right-click here
+          <div id="ui-context-menu" data-menu
+            class="absolute z-20 hidden w-28 rounded-md border border-gray-200 bg-white p-1 shadow-lg">
+            <button type="button" onclick="closeMenus()"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Open</button>
+            <button type="button" onclick="closeMenus()"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-gray-700 hover:bg-gray-100">Rename</button>
+            <button type="button" onclick="closeMenus()"
+              class="block w-full rounded px-2 py-1 text-left text-xs text-red-600 hover:bg-red-50">Delete</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 69. Bottom sheet -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Bottom sheet</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="toggleSheet(true)"
+            class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-indigo-500">
+            Open sheet
+          </button>
+        </div>
+      </article>
+
+      <!-- 70. Command palette -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Command palette</h2>
+        <div class="flex flex-1 items-center">
+          <button type="button" onclick="openCommand()"
+            class="inline-flex w-full items-center gap-2 rounded-md border border-gray-300 bg-white px-2.5 py-1.5 text-left text-xs text-gray-400 shadow-sm hover:bg-gray-50">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+            </svg>
+            <span class="flex-1">Search commands...</span>
+            <kbd class="rounded border border-gray-200 bg-gray-50 px-1 font-sans text-[10px] text-gray-500">⌘K</kbd>
+          </button>
+        </div>
+      </article>
+
+      <!-- 71. Circular progress ring -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Circular progress ring</h2>
+        <div class="flex flex-1 items-center justify-center">
+          <svg viewBox="0 0 80 80" class="h-24 w-24" role="img" aria-label="Progress 72 percent">
+            <circle cx="40" cy="40" r="30" fill="none" stroke="#e5e7eb" stroke-width="8" />
+            <circle cx="40" cy="40" r="30" fill="none" stroke="#4f46e5" stroke-width="8" stroke-linecap="round"
+              pathLength="100" stroke-dasharray="72 28" transform="rotate(-90 40 40)" />
+            <text x="40" y="44" text-anchor="middle" class="fill-gray-900 text-[15px] font-bold">72%</text>
+          </svg>
+        </div>
+      </article>
+
+      <!-- 72. Description list -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Description list</h2>
+        <dl class="flex flex-1 flex-col justify-center divide-y divide-gray-100 text-xs">
+          <div class="grid grid-cols-3 gap-2 py-1.5">
+            <dt class="text-gray-500">Name</dt>
+            <dd class="col-span-2 font-medium text-gray-900">Jane Doe</dd>
+          </div>
+          <div class="grid grid-cols-3 gap-2 py-1.5">
+            <dt class="text-gray-500">Plan</dt>
+            <dd class="col-span-2 font-medium text-gray-900">Pro</dd>
+          </div>
+          <div class="grid grid-cols-3 gap-2 py-1.5">
+            <dt class="text-gray-500">Status</dt>
+            <dd class="col-span-2 font-medium text-green-600">Active</dd>
+          </div>
+        </dl>
+      </article>
+
+      <!-- 73. Carousel -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Carousel</h2>
+        <div class="flex flex-1 flex-col justify-center" data-carousel data-index="0">
+          <div class="relative overflow-hidden rounded-md">
+            <div
+              class="slide flex h-20 items-center justify-center bg-gradient-to-br from-indigo-500 to-purple-500 text-xs font-semibold text-white"
+              data-slide>Slide 1 of 3</div>
+            <div
+              class="slide hidden h-20 items-center justify-center bg-gradient-to-br from-emerald-500 to-teal-500 text-xs font-semibold text-white"
+              data-slide>Slide 2 of 3</div>
+            <div
+              class="slide hidden h-20 items-center justify-center bg-gradient-to-br from-amber-400 to-orange-500 text-xs font-semibold text-white"
+              data-slide>Slide 3 of 3</div>
+            <button type="button" aria-label="Previous slide" onclick="carouselStep(this, -1)"
+              class="absolute left-1 top-1/2 -translate-y-1/2 rounded-full bg-white/80 p-1 text-gray-700 hover:bg-white">
+              <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <path d="m15 18-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button type="button" aria-label="Next slide" onclick="carouselStep(this, 1)"
+              class="absolute right-1 top-1/2 -translate-y-1/2 rounded-full bg-white/80 p-1 text-gray-700 hover:bg-white">
+              <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <path d="m9 18 6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+          <div class="mt-1.5 flex justify-center gap-1">
+            <span class="h-1.5 w-1.5 rounded-full bg-indigo-600" data-dot></span>
+            <span class="h-1.5 w-1.5 rounded-full bg-gray-300" data-dot></span>
+            <span class="h-1.5 w-1.5 rounded-full bg-gray-300" data-dot></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 74. Data table -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Data table</h2>
+        <div class="flex flex-1 flex-col justify-center overflow-hidden rounded-md border border-gray-200">
+          <div class="flex items-center justify-between border-b border-gray-200 bg-gray-50 px-2 py-1.5">
+            <span class="text-[11px] font-semibold text-gray-700">Users</span>
+            <button type="button"
+              class="rounded border border-gray-300 bg-white px-1.5 py-0.5 text-[10px] font-medium text-gray-600 hover:bg-gray-50">Export</button>
+          </div>
+          <table class="w-full text-left text-[10px]">
+            <thead class="bg-gray-50 text-gray-500">
+              <tr>
+                <th scope="col" class="px-2 py-1"><input type="checkbox"
+                    class="h-3 w-3 rounded border-gray-300 accent-indigo-600" aria-label="Select all" /></th>
+                <th scope="col" class="px-1 py-1 font-medium">User</th>
+                <th scope="col" class="px-2 py-1 font-medium">Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr>
+                <td class="px-2 py-1"><input type="checkbox" checked
+                    class="h-3 w-3 rounded border-gray-300 accent-indigo-600" aria-label="Select Alex" /></td>
+                <td class="px-1 py-1 text-gray-800">Alex</td>
+                <td class="px-2 py-1"><span
+                    class="rounded-full bg-green-100 px-1.5 py-0.5 text-[9px] font-medium text-green-800">Active</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-2 py-1"><input type="checkbox" class="h-3 w-3 rounded border-gray-300 accent-indigo-600"
+                    aria-label="Select Sam" /></td>
+                <td class="px-1 py-1 text-gray-800">Sam</td>
+                <td class="px-2 py-1"><span
+                    class="rounded-full bg-gray-100 px-1.5 py-0.5 text-[9px] font-medium text-gray-700">Away</span></td>
+              </tr>
+              <tr>
+                <td class="px-2 py-1"><input type="checkbox" class="h-3 w-3 rounded border-gray-300 accent-indigo-600"
+                    aria-label="Select Kim" /></td>
+                <td class="px-1 py-1 text-gray-800">Kim</td>
+                <td class="px-2 py-1"><span
+                    class="rounded-full bg-green-100 px-1.5 py-0.5 text-[9px] font-medium text-green-800">Active</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- 75. Calendar -->
+      <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+        <h2 class="mb-3 text-sm font-semibold text-gray-900">Calendar</h2>
+        <div class="flex-1">
+          <p class="mb-1 text-center text-xs font-semibold text-gray-900">December 2026</p>
+          <div class="grid grid-cols-7 gap-y-0.5 text-center text-[9px] text-gray-400">
+            <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+          </div>
+          <div class="grid grid-cols-7 gap-y-0.5 text-center text-[10px] text-gray-700">
+            <span></span><span></span>
+            <span class="py-0.5">1</span><span class="py-0.5">2</span><span class="py-0.5">3</span><span
+              class="py-0.5">4</span><span class="py-0.5">5</span>
+            <span class="py-0.5">6</span><span class="py-0.5">7</span><span class="py-0.5">8</span><span
+              class="py-0.5">9</span><span class="py-0.5">10</span><span class="py-0.5">11</span><span
+              class="py-0.5">12</span>
+            <span class="py-0.5">13</span><span class="py-0.5">14</span><span class="py-0.5">15</span><span
+              class="py-0.5">16</span><span class="py-0.5">17</span><span class="py-0.5">18</span><span
+              class="py-0.5">19</span>
+            <span class="py-0.5">20</span><span class="py-0.5">21</span><span class="py-0.5">22</span>
+            <span
+              class="mx-auto flex h-5 w-5 items-center justify-center rounded-full bg-indigo-600 font-semibold text-white">23</span>
+            <span class="py-0.5">24</span><span class="py-0.5">25</span><span class="py-0.5">26</span>
+            <span class="py-0.5">27</span><span class="py-0.5">28</span><span class="py-0.5">29</span><span
+              class="py-0.5">30</span><span class="py-0.5">31</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="mt-10">
+      <header class="mb-4">
+        <h2 class="text-xl font-bold tracking-tight text-gray-900">Charts</h2>
+        <p class="mt-1 text-sm text-gray-600">
+          Sample dashboard and stock charts — 5 per row.
+        </p>
+      </header>
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <!-- 41. Vertical bar chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Vertical bar chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Vertical bar chart">
+              <line x1="8" y1="88" x2="152" y2="88" stroke="#e5e7eb" stroke-width="1" />
+              <g class="fill-indigo-500">
+                <rect x="16" y="48" width="16" height="40" rx="2" class="transition hover:fill-indigo-700" />
+                <rect x="40" y="28" width="16" height="60" rx="2" class="transition hover:fill-indigo-700" />
+                <rect x="64" y="58" width="16" height="30" rx="2" class="transition hover:fill-indigo-700" />
+                <rect x="88" y="18" width="16" height="70" rx="2" class="transition hover:fill-indigo-700" />
+                <rect x="112" y="38" width="16" height="50" rx="2" class="transition hover:fill-indigo-700" />
+                <rect x="136" y="26" width="16" height="62" rx="2" class="transition hover:fill-indigo-700" />
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- 42. Horizontal bar chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Horizontal bar chart</h2>
+          <div class="flex flex-1 flex-col justify-center gap-2 text-[10px] text-gray-500">
+            <div class="flex items-center gap-2">
+              <span class="w-7">Mon</span>
+              <div class="h-2 flex-1 rounded-full bg-gray-100">
+                <div class="h-2 w-4/5 rounded-full bg-indigo-500"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-7">Tue</span>
+              <div class="h-2 flex-1 rounded-full bg-gray-100">
+                <div class="h-2 w-[55%] rounded-full bg-indigo-500"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-7">Wed</span>
+              <div class="h-2 flex-1 rounded-full bg-gray-100">
+                <div class="h-2 w-[90%] rounded-full bg-indigo-500"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-7">Thu</span>
+              <div class="h-2 flex-1 rounded-full bg-gray-100">
+                <div class="h-2 w-[40%] rounded-full bg-indigo-500"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 43. Line chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Line chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Line chart">
+              <g stroke="#e5e7eb" stroke-width="1">
+                <line x1="8" y1="20" x2="152" y2="20" />
+                <line x1="8" y1="50" x2="152" y2="50" />
+                <line x1="8" y1="80" x2="152" y2="80" />
+              </g>
+              <polyline points="12,70 40,55 68,62 96,32 124,42 148,18" fill="none" stroke="currentColor"
+                class="text-indigo-600" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <g class="fill-indigo-600">
+                <circle cx="12" cy="70" r="2.5" />
+                <circle cx="40" cy="55" r="2.5" />
+                <circle cx="68" cy="62" r="2.5" />
+                <circle cx="96" cy="32" r="2.5" />
+                <circle cx="124" cy="42" r="2.5" />
+                <circle cx="148" cy="18" r="2.5" />
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- 44. Donut chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Donut chart</h2>
+          <div class="flex flex-1 items-center justify-center gap-3">
+            <svg viewBox="0 0 80 80" class="h-24 w-24 shrink-0" role="img" aria-label="Donut chart">
+              <circle cx="40" cy="40" r="30" fill="none" stroke="#e5e7eb" stroke-width="10" />
+              <g transform="rotate(-90 40 40)" fill="none" stroke-width="10">
+                <circle cx="40" cy="40" r="30" pathLength="100" stroke="#4f46e5" stroke-dasharray="45 55" />
+                <circle cx="40" cy="40" r="30" pathLength="100" stroke="#10b981" stroke-dasharray="30 70"
+                  stroke-dashoffset="-45" />
+                <circle cx="40" cy="40" r="30" pathLength="100" stroke="#f59e0b" stroke-dasharray="25 75"
+                  stroke-dashoffset="-75" />
+              </g>
+              <text x="40" y="43" text-anchor="middle" class="fill-gray-900 text-[11px] font-semibold">1.2k</text>
+            </svg>
+            <div class="flex flex-col gap-1 text-[10px] text-gray-600">
+              <span class="flex items-center gap-1"><span class="h-2 w-2 rounded-sm bg-indigo-600"></span>45%</span>
+              <span class="flex items-center gap-1"><span class="h-2 w-2 rounded-sm bg-emerald-500"></span>30%</span>
+              <span class="flex items-center gap-1"><span class="h-2 w-2 rounded-sm bg-amber-500"></span>25%</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 45. Area chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Area chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Area chart">
+              <path d="M8 80 L35 60 L62 68 L89 40 L116 50 L148 22 L148 88 L8 88 Z" fill="#6366f1" fill-opacity="0.2" />
+              <path d="M8 80 L35 60 L62 68 L89 40 L116 50 L148 22" fill="none" stroke="currentColor"
+                class="text-indigo-600" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <line x1="8" y1="88" x2="152" y2="88" stroke="#e5e7eb" stroke-width="1" />
+            </svg>
+          </div>
+        </article>
+
+        <!-- 46. Stacked bar chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Stacked bar chart</h2>
+          <div class="flex flex-1 flex-col justify-center gap-3 text-[10px]">
+            <div>
+              <div class="mb-1 flex justify-between text-gray-500"><span>Traffic sources</span><span>100%</span></div>
+              <div class="flex h-3 overflow-hidden rounded bg-gray-100">
+                <div class="w-[45%] bg-indigo-500"></div>
+                <div class="w-[30%] bg-emerald-500"></div>
+                <div class="w-[25%] bg-amber-400"></div>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-x-3 gap-y-1 text-gray-500">
+              <span class="flex items-center gap-1"><span class="h-2 w-2 rounded-sm bg-indigo-500"></span>Web</span>
+              <span class="flex items-center gap-1"><span class="h-2 w-2 rounded-sm bg-emerald-500"></span>App</span>
+              <span class="flex items-center gap-1"><span class="h-2 w-2 rounded-sm bg-amber-400"></span>Other</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 47. Scatter plot -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Scatter plot</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Scatter plot">
+              <g stroke="#e5e7eb" stroke-width="1">
+                <line x1="12" y1="20" x2="150" y2="20" />
+                <line x1="12" y1="50" x2="150" y2="50" />
+                <line x1="12" y1="82" x2="150" y2="82" />
+                <line x1="12" y1="14" x2="12" y2="82" />
+              </g>
+              <g fill="#4f46e5">
+                <circle cx="28" cy="70" r="3" />
+                <circle cx="42" cy="62" r="3" />
+                <circle cx="55" cy="66" r="3" />
+                <circle cx="68" cy="48" r="3" />
+                <circle cx="80" cy="54" r="3" />
+                <circle cx="96" cy="36" r="3" />
+                <circle cx="112" cy="42" r="3" />
+                <circle cx="128" cy="24" r="3" />
+                <circle cx="140" cy="30" r="3" />
+              </g>
+              <g fill="#10b981">
+                <circle cx="36" cy="52" r="2.5" />
+                <circle cx="74" cy="40" r="2.5" />
+                <circle cx="120" cy="52" r="2.5" />
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- 48. Radar chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Radar chart</h2>
+          <div class="flex flex-1 items-center justify-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Radar chart">
+              <g fill="none" stroke="#e5e7eb" stroke-width="1">
+                <polygon points="80,15 113.3,39.2 100.6,78.3 59.4,78.3 46.7,39.2" />
+                <polygon points="80,32.5 96.6,44.6 90.3,64.2 69.7,64.2 63.4,44.6" />
+                <line x1="80" y1="50" x2="80" y2="15" />
+                <line x1="80" y1="50" x2="113.3" y2="39.2" />
+                <line x1="80" y1="50" x2="100.6" y2="78.3" />
+                <line x1="80" y1="50" x2="59.4" y2="78.3" />
+                <line x1="80" y1="50" x2="46.7" y2="39.2" />
+              </g>
+              <polygon points="80,18.5 103.3,42.4 96.5,72.7 68.7,65.6 55,41.9" fill="#6366f1" fill-opacity="0.25"
+                stroke="#4f46e5" stroke-width="2" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </article>
+
+        <!-- 49. Sparkline -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Sparkline</h2>
+          <div class="flex flex-1 flex-col justify-center gap-1">
+            <div class="flex items-baseline gap-2">
+              <span class="text-xl font-bold tracking-tight text-gray-900">8,420</span>
+              <span class="text-[10px] font-medium text-green-600">+18%</span>
+            </div>
+            <svg viewBox="0 0 160 40" class="h-10 w-full" role="img" aria-label="Sparkline">
+              <polyline points="4,30 24,25 44,28 64,18 84,22 104,12 124,16 156,6" fill="none" stroke="currentColor"
+                class="text-indigo-600" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </article>
+
+        <!-- 50. Gauge chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Gauge chart</h2>
+          <div class="flex flex-1 items-center justify-center">
+            <svg viewBox="0 0 120 80" class="h-24 w-32" role="img" aria-label="Gauge chart showing 65 percent">
+              <path d="M15 70 A45 45 0 0 1 105 70" fill="none" stroke="#e5e7eb" stroke-width="10"
+                stroke-linecap="round" />
+              <path d="M15 70 A45 45 0 0 1 105 70" fill="none" stroke="#4f46e5" stroke-width="10" stroke-linecap="round"
+                pathLength="100" stroke-dasharray="65 35" />
+              <text x="60" y="62" text-anchor="middle" class="fill-gray-900 text-[14px] font-bold">65%</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- 51. Candlestick chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Candlestick chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Candlestick stock chart">
+              <g stroke="#e5e7eb" stroke-width="1">
+                <line x1="8" y1="20" x2="152" y2="20" />
+                <line x1="8" y1="50" x2="152" y2="50" />
+                <line x1="8" y1="80" x2="152" y2="80" />
+              </g>
+              <g stroke="#10b981" stroke-width="1.2">
+                <line x1="14" y1="20" x2="14" y2="78" />
+                <line x1="54" y1="18" x2="54" y2="58" />
+                <line x1="94" y1="10" x2="94" y2="44" />
+                <line x1="134" y1="8" x2="134" y2="38" />
+              </g>
+              <g fill="#10b981">
+                <rect x="11" y="38" width="6" height="32" rx="0.5" />
+                <rect x="51" y="26" width="6" height="24" rx="0.5" />
+                <rect x="91" y="16" width="6" height="22" rx="0.5" />
+                <rect x="131" y="12" width="6" height="18" rx="0.5" />
+              </g>
+              <g stroke="#f43f5e" stroke-width="1.2">
+                <line x1="34" y1="26" x2="34" y2="68" />
+                <line x1="74" y1="14" x2="74" y2="52" />
+                <line x1="114" y1="12" x2="114" y2="48" />
+              </g>
+              <g fill="#f43f5e">
+                <rect x="31" y="44" width="6" height="16" rx="0.5" />
+                <rect x="71" y="32" width="6" height="14" rx="0.5" />
+                <rect x="111" y="24" width="6" height="16" rx="0.5" />
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- 52. OHLC chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">OHLC chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="OHLC stock chart">
+              <g stroke="#e5e7eb" stroke-width="1">
+                <line x1="8" y1="20" x2="152" y2="20" />
+                <line x1="8" y1="50" x2="152" y2="50" />
+                <line x1="8" y1="80" x2="152" y2="80" />
+              </g>
+              <g stroke="#10b981" stroke-width="1.6" stroke-linecap="round">
+                <line x1="16" y1="36" x2="16" y2="80" />
+                <path d="M12 70h4M16 44h4" />
+                <line x1="56" y1="20" x2="56" y2="62" />
+                <path d="M52 50h4M56 30h4" />
+                <line x1="76" y1="14" x2="76" y2="56" />
+                <path d="M72 46h4M76 24h4" />
+                <line x1="116" y1="10" x2="116" y2="44" />
+                <path d="M112 36h4M116 16h4" />
+              </g>
+              <g stroke="#f43f5e" stroke-width="1.6" stroke-linecap="round">
+                <line x1="36" y1="28" x2="36" y2="72" />
+                <path d="M32 42h4M36 60h4" />
+                <line x1="96" y1="16" x2="96" y2="50" />
+                <path d="M92 26h4M96 44h4" />
+                <line x1="136" y1="8" x2="136" y2="38" />
+                <path d="M132 18h4M136 30h4" />
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- 53. Volume chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Volume chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Trading volume bar chart">
+              <line x1="8" y1="88" x2="152" y2="88" stroke="#e5e7eb" stroke-width="1" />
+              <g fill="#10b981">
+                <rect x="10" y="62" width="10" height="26" rx="1" />
+                <rect x="40" y="68" width="10" height="20" rx="1" />
+                <rect x="55" y="34" width="10" height="54" rx="1" />
+                <rect x="85" y="24" width="10" height="64" rx="1" />
+                <rect x="115" y="18" width="10" height="70" rx="1" />
+                <rect x="145" y="30" width="10" height="58" rx="1" />
+              </g>
+              <g fill="#f43f5e">
+                <rect x="25" y="46" width="10" height="42" rx="1" />
+                <rect x="70" y="56" width="10" height="32" rx="1" />
+                <rect x="100" y="44" width="10" height="44" rx="1" />
+                <rect x="130" y="50" width="10" height="38" rx="1" />
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- 54. Price with moving average -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Price + moving average</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img"
+              aria-label="Stock price with moving average lines">
+              <g stroke="#e5e7eb" stroke-width="1">
+                <line x1="8" y1="20" x2="152" y2="20" />
+                <line x1="8" y1="50" x2="152" y2="50" />
+                <line x1="8" y1="80" x2="152" y2="80" />
+              </g>
+              <polyline points="10,72 30,62 50,70 70,48 90,55 110,34 130,42 150,20" fill="none" stroke="#4f46e5"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <polyline points="10,68 30,65 50,62 70,58 90,52 110,45 130,40 150,32" fill="none" stroke="#f59e0b"
+                stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </article>
+
+        <!-- 55. Bollinger bands -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Bollinger bands</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Bollinger bands stock chart">
+              <polygon
+                points="10,46 28,38 46,42 64,28 82,34 100,18 118,22 136,10 150,14 150,40 136,36 118,50 100,46 82,64 64,56 46,74 28,68 10,78"
+                fill="#6366f1" fill-opacity="0.14" />
+              <polyline points="10,62 28,53 46,58 64,42 82,49 100,32 118,36 136,23 150,27" fill="none" stroke="#f59e0b"
+                stroke-width="1.5" stroke-dasharray="4 3" stroke-linejoin="round" />
+              <polyline points="10,60 28,50 46,56 64,40 82,46 100,30 118,34 136,20 150,24" fill="none" stroke="#4f46e5"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </article>
+
+        <!-- 56. Heikin-Ashi chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Heikin-Ashi chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Heikin-Ashi stock chart">
+              <g stroke="#e5e7eb" stroke-width="1">
+                <line x1="8" y1="20" x2="152" y2="20" />
+                <line x1="8" y1="50" x2="152" y2="50" />
+                <line x1="8" y1="80" x2="152" y2="80" />
+              </g>
+              <g stroke="#10b981" stroke-width="1.2">
+                <line x1="16" y1="44" x2="16" y2="76" />
+                <line x1="38" y1="38" x2="38" y2="68" />
+                <line x1="60" y1="32" x2="60" y2="60" />
+                <line x1="82" y1="26" x2="82" y2="52" />
+                <line x1="126" y1="18" x2="126" y2="42" />
+                <line x1="146" y1="12" x2="146" y2="36" />
+              </g>
+              <g fill="#10b981">
+                <rect x="12" y="48" width="8" height="20" rx="0.5" />
+                <rect x="34" y="42" width="8" height="18" rx="0.5" />
+                <rect x="56" y="36" width="8" height="18" rx="0.5" />
+                <rect x="78" y="30" width="8" height="18" rx="0.5" />
+                <rect x="122" y="22" width="8" height="16" rx="0.5" />
+                <rect x="142" y="16" width="8" height="16" rx="0.5" />
+              </g>
+              <line x1="104" y1="24" x2="104" y2="50" stroke="#f43f5e" stroke-width="1.2" />
+              <rect x="100" y="32" width="8" height="14" rx="0.5" fill="#f43f5e" />
+            </svg>
+          </div>
+        </article>
+
+        <!-- 57. Renko chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Renko chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Renko brick chart">
+              <g fill="#10b981">
+                <rect x="8" y="72" width="16" height="12" rx="1" />
+                <rect x="26" y="58" width="16" height="12" rx="1" />
+                <rect x="44" y="44" width="16" height="12" rx="1" />
+                <rect x="62" y="30" width="16" height="12" rx="1" />
+                <rect x="134" y="58" width="16" height="12" rx="1" />
+              </g>
+              <g fill="#f43f5e">
+                <rect x="80" y="44" width="16" height="12" rx="1" />
+                <rect x="98" y="58" width="16" height="12" rx="1" />
+                <rect x="116" y="72" width="16" height="12" rx="1" />
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- 58. Point & Figure chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Point &amp; Figure chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Point and Figure chart">
+              <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="700"
+                text-anchor="middle">
+                <g fill="#10b981">
+                  <text x="16" y="83">X</text><text x="16" y="71">X</text><text x="16" y="59">X</text><text x="16"
+                    y="47">X</text><text x="16" y="35">X</text>
+                  <text x="52" y="59">X</text><text x="52" y="47">X</text><text x="52" y="35">X</text><text x="52"
+                    y="23">X</text>
+                  <text x="88" y="71">X</text><text x="88" y="59">X</text><text x="88" y="47">X</text><text x="88"
+                    y="35">X</text><text x="88" y="23">X</text>
+                  <text x="124" y="47">X</text><text x="124" y="35">X</text><text x="124" y="23">X</text>
+                </g>
+                <g fill="#f43f5e">
+                  <text x="34" y="47">O</text><text x="34" y="59">O</text><text x="34" y="71">O</text>
+                  <text x="70" y="35">O</text><text x="70" y="47">O</text><text x="70" y="59">O</text><text x="70"
+                    y="71">O</text><text x="70" y="83">O</text>
+                  <text x="106" y="35">O</text><text x="106" y="47">O</text><text x="106" y="59">O</text>
+                  <text x="142" y="35">O</text><text x="142" y="47">O</text><text x="142" y="59">O</text><text x="142"
+                    y="71">O</text>
+                </g>
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- 59. Waterfall chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Waterfall chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Waterfall chart">
+              <line x1="8" y1="88" x2="152" y2="88" stroke="#e5e7eb" stroke-width="1" />
+              <g stroke="#9ca3af" stroke-width="1" stroke-dasharray="2 2">
+                <line x1="28" y1="68" x2="36" y2="68" />
+                <line x1="52" y1="52" x2="60" y2="52" />
+                <line x1="76" y1="40" x2="84" y2="40" />
+                <line x1="100" y1="54" x2="108" y2="54" />
+                <line x1="124" y1="44" x2="132" y2="44" />
+              </g>
+              <rect x="12" y="68" width="16" height="20" rx="1" fill="#6366f1" />
+              <rect x="36" y="52" width="16" height="16" rx="1" fill="#10b981" />
+              <rect x="60" y="40" width="16" height="12" rx="1" fill="#10b981" />
+              <rect x="84" y="40" width="16" height="14" rx="1" fill="#f43f5e" />
+              <rect x="108" y="44" width="16" height="10" rx="1" fill="#10b981" />
+              <rect x="132" y="44" width="16" height="44" rx="1" fill="#6366f1" />
+            </svg>
+          </div>
+        </article>
+
+        <!-- 60. Step-line chart -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Step-line chart</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Step-line stock chart">
+              <g stroke="#e5e7eb" stroke-width="1">
+                <line x1="8" y1="20" x2="152" y2="20" />
+                <line x1="8" y1="50" x2="152" y2="50" />
+                <line x1="8" y1="80" x2="152" y2="80" />
+              </g>
+              <path d="M8 78 H30 V62 H52 V68 H74 V46 H96 V52 H118 V30 H148 V88 H8 Z" fill="#6366f1"
+                fill-opacity="0.12" />
+              <path d="M8 78 H30 V62 H52 V68 H74 V46 H96 V52 H118 V30 H148" fill="none" stroke="#4f46e5"
+                stroke-width="2.5" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </article>
+
+        <!-- Heatmap -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Heatmap</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Heatmap chart">
+              <rect x="18" y="12" width="18" height="13" rx="2" fill="#dbeafe" />
+              <rect x="39" y="12" width="18" height="13" rx="2" fill="#60a5fa" />
+              <rect x="60" y="12" width="18" height="13" rx="2" fill="#1d4ed8" />
+              <rect x="81" y="12" width="18" height="13" rx="2" fill="#93c5fd" />
+              <rect x="102" y="12" width="18" height="13" rx="2" fill="#3b82f6" />
+              <rect x="123" y="12" width="18" height="13" rx="2" fill="#60a5fa" />
+              <rect x="18" y="28" width="18" height="13" rx="2" fill="#3b82f6" />
+              <rect x="39" y="28" width="18" height="13" rx="2" fill="#1d4ed8" />
+              <rect x="60" y="28" width="18" height="13" rx="2" fill="#60a5fa" />
+              <rect x="81" y="28" width="18" height="13" rx="2" fill="#dbeafe" />
+              <rect x="102" y="28" width="18" height="13" rx="2" fill="#60a5fa" />
+              <rect x="123" y="28" width="18" height="13" rx="2" fill="#1d4ed8" />
+              <rect x="18" y="44" width="18" height="13" rx="2" fill="#93c5fd" />
+              <rect x="39" y="44" width="18" height="13" rx="2" fill="#60a5fa" />
+              <rect x="60" y="44" width="18" height="13" rx="2" fill="#3b82f6" />
+              <rect x="81" y="44" width="18" height="13" rx="2" fill="#93c5fd" />
+              <rect x="102" y="44" width="18" height="13" rx="2" fill="#1d4ed8" />
+              <rect x="123" y="44" width="18" height="13" rx="2" fill="#3b82f6" />
+              <rect x="18" y="60" width="18" height="13" rx="2" fill="#60a5fa" />
+              <rect x="39" y="60" width="18" height="13" rx="2" fill="#dbeafe" />
+              <rect x="60" y="60" width="18" height="13" rx="2" fill="#1d4ed8" />
+              <rect x="81" y="60" width="18" height="13" rx="2" fill="#3b82f6" />
+              <rect x="102" y="60" width="18" height="13" rx="2" fill="#dbeafe" />
+              <rect x="123" y="60" width="18" height="13" rx="2" fill="#60a5fa" />
+              <text x="24" y="92" text-anchor="middle" class="fill-gray-500 text-[6px]">Low</text>
+              <rect x="55" y="86" width="10" height="6" rx="1" fill="#dbeafe" />
+              <rect x="69" y="86" width="10" height="6" rx="1" fill="#93c5fd" />
+              <rect x="83" y="86" width="10" height="6" rx="1" fill="#60a5fa" />
+              <rect x="97" y="86" width="10" height="6" rx="1" fill="#3b82f6" />
+              <text x="137" y="92" text-anchor="middle" class="fill-gray-500 text-[6px]">High</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Contribution heatmap -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Contribution heatmap</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="GitHub-style contribution heatmap">
+              <g class="fill-gray-500 text-[5.5px]"><text x="17" y="20">Jan</text><text x="51" y="20">Mar</text><text
+                  x="85" y="20">May</text><text x="119" y="20">Jul</text></g>
+              <rect x="17" y="26" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="17" y="34" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="17" y="42" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="17" y="50" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="17" y="58" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="17" y="66" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="17" y="74" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="25" y="26" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="25" y="34" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="25" y="42" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="25" y="50" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="25" y="58" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="25" y="66" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="25" y="74" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="33" y="26" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="33" y="34" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="33" y="42" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="33" y="50" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="33" y="58" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="33" y="66" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="33" y="74" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="41" y="26" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="41" y="34" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="41" y="42" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="41" y="50" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="41" y="58" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="41" y="66" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="41" y="74" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="49" y="26" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="49" y="34" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="49" y="42" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="49" y="50" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="49" y="58" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="49" y="66" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="49" y="74" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="57" y="26" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="57" y="34" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="57" y="42" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="57" y="50" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="57" y="58" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="57" y="66" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="57" y="74" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="65" y="26" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="65" y="34" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="65" y="42" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="65" y="50" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="65" y="58" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="65" y="66" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="65" y="74" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="73" y="26" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="73" y="34" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="73" y="42" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="73" y="50" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="73" y="58" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="73" y="66" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="73" y="74" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="81" y="26" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="81" y="34" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="81" y="42" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="81" y="50" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="81" y="58" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="81" y="66" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="81" y="74" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="89" y="26" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="89" y="34" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="89" y="42" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="89" y="50" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="89" y="58" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="89" y="66" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="89" y="74" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="97" y="26" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="97" y="34" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="97" y="42" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="97" y="50" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="97" y="58" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="97" y="66" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="97" y="74" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="105" y="26" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="105" y="34" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="105" y="42" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="105" y="50" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="105" y="58" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="105" y="66" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="105" y="74" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="113" y="26" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="113" y="34" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="113" y="42" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="113" y="50" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="113" y="58" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="113" y="66" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="113" y="74" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="121" y="26" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="121" y="34" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="121" y="42" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="121" y="50" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="121" y="58" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="121" y="66" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="121" y="74" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="129" y="26" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="129" y="34" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="129" y="42" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="129" y="50" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="129" y="58" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="129" y="66" width="6.5" height="6.5" rx="1" fill="#9be9a8" />
+              <rect x="129" y="74" width="6.5" height="6.5" rx="1" fill="#30a14e" />
+              <rect x="137" y="26" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="137" y="34" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="137" y="42" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="137" y="50" width="6.5" height="6.5" rx="1" fill="#216e39" />
+              <rect x="137" y="58" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <rect x="137" y="66" width="6.5" height="6.5" rx="1" fill="#ebedf0" />
+              <rect x="137" y="74" width="6.5" height="6.5" rx="1" fill="#40c463" />
+              <text x="54" y="94" class="fill-gray-500 text-[5.5px]">Less</text>
+              <rect x="71" y="88" width="6" height="6" rx="1" fill="#ebedf0" />
+              <rect x="79" y="88" width="6" height="6" rx="1" fill="#9be9a8" />
+              <rect x="87" y="88" width="6" height="6" rx="1" fill="#40c463" />
+              <rect x="95" y="88" width="6" height="6" rx="1" fill="#30a14e" />
+              <rect x="103" y="88" width="6" height="6" rx="1" fill="#216e39" />
+              <text x="117" y="94" class="fill-gray-500 text-[5.5px]">More</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Calendar heatmap -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Calendar heatmap</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Calendar heatmap">
+              <text x="80" y="11" text-anchor="middle" class="fill-gray-500 text-[7px] font-medium">December</text>
+              <text x="20" y="23" text-anchor="middle" class="fill-gray-400 text-[5.5px]">M</text>
+              <text x="40" y="23" text-anchor="middle" class="fill-gray-400 text-[5.5px]">T</text>
+              <text x="60" y="23" text-anchor="middle" class="fill-gray-400 text-[5.5px]">W</text>
+              <text x="80" y="23" text-anchor="middle" class="fill-gray-400 text-[5.5px]">T</text>
+              <text x="100" y="23" text-anchor="middle" class="fill-gray-400 text-[5.5px]">F</text>
+              <text x="120" y="23" text-anchor="middle" class="fill-gray-400 text-[5.5px]">S</text>
+              <text x="140" y="23" text-anchor="middle" class="fill-gray-400 text-[5.5px]">S</text>
+              <rect x="32" y="28" width="16" height="10" rx="2" fill="#93c5fd" />
+              <text x="40" y="35" text-anchor="middle" class="fill-gray-600 text-[5px]">1</text>
+              <rect x="52" y="28" width="16" height="10" rx="2" fill="#dbeafe" />
+              <text x="60" y="35" text-anchor="middle" class="fill-gray-600 text-[5px]">2</text>
+              <rect x="72" y="28" width="16" height="10" rx="2" fill="#f3f4f6" />
+              <text x="80" y="35" text-anchor="middle" class="fill-gray-600 text-[5px]">3</text>
+              <rect x="92" y="28" width="16" height="10" rx="2" fill="#1d4ed8" />
+              <text x="100" y="35" text-anchor="middle" class="fill-white text-[5px] font-medium">4</text>
+              <rect x="112" y="28" width="16" height="10" rx="2" fill="#3b82f6" />
+              <text x="120" y="35" text-anchor="middle" class="fill-white text-[5px] font-medium">5</text>
+              <rect x="132" y="28" width="16" height="10" rx="2" fill="#60a5fa" />
+              <text x="140" y="35" text-anchor="middle" class="fill-gray-600 text-[5px]">6</text>
+              <rect x="12" y="42" width="16" height="10" rx="2" fill="#93c5fd" />
+              <text x="20" y="49" text-anchor="middle" class="fill-gray-600 text-[5px]">7</text>
+              <rect x="32" y="42" width="16" height="10" rx="2" fill="#dbeafe" />
+              <text x="40" y="49" text-anchor="middle" class="fill-gray-600 text-[5px]">8</text>
+              <rect x="52" y="42" width="16" height="10" rx="2" fill="#f3f4f6" />
+              <text x="60" y="49" text-anchor="middle" class="fill-gray-600 text-[5px]">9</text>
+              <rect x="72" y="42" width="16" height="10" rx="2" fill="#1d4ed8" />
+              <text x="80" y="49" text-anchor="middle" class="fill-white text-[5px] font-medium">10</text>
+              <rect x="92" y="42" width="16" height="10" rx="2" fill="#3b82f6" />
+              <text x="100" y="49" text-anchor="middle" class="fill-white text-[5px] font-medium">11</text>
+              <rect x="112" y="42" width="16" height="10" rx="2" fill="#60a5fa" />
+              <text x="120" y="49" text-anchor="middle" class="fill-gray-600 text-[5px]">12</text>
+              <rect x="132" y="42" width="16" height="10" rx="2" fill="#93c5fd" />
+              <text x="140" y="49" text-anchor="middle" class="fill-gray-600 text-[5px]">13</text>
+              <rect x="12" y="56" width="16" height="10" rx="2" fill="#dbeafe" />
+              <text x="20" y="63" text-anchor="middle" class="fill-gray-600 text-[5px]">14</text>
+              <rect x="32" y="56" width="16" height="10" rx="2" fill="#f3f4f6" />
+              <text x="40" y="63" text-anchor="middle" class="fill-gray-600 text-[5px]">15</text>
+              <rect x="52" y="56" width="16" height="10" rx="2" fill="#1d4ed8" />
+              <text x="60" y="63" text-anchor="middle" class="fill-white text-[5px] font-medium">16</text>
+              <rect x="72" y="56" width="16" height="10" rx="2" fill="#3b82f6" />
+              <text x="80" y="63" text-anchor="middle" class="fill-white text-[5px] font-medium">17</text>
+              <rect x="92" y="56" width="16" height="10" rx="2" fill="#60a5fa" />
+              <text x="100" y="63" text-anchor="middle" class="fill-gray-600 text-[5px]">18</text>
+              <rect x="112" y="56" width="16" height="10" rx="2" fill="#93c5fd" />
+              <text x="120" y="63" text-anchor="middle" class="fill-gray-600 text-[5px]">19</text>
+              <rect x="132" y="56" width="16" height="10" rx="2" fill="#dbeafe" />
+              <text x="140" y="63" text-anchor="middle" class="fill-gray-600 text-[5px]">20</text>
+              <rect x="12" y="70" width="16" height="10" rx="2" fill="#f3f4f6" />
+              <text x="20" y="77" text-anchor="middle" class="fill-gray-600 text-[5px]">21</text>
+              <rect x="32" y="70" width="16" height="10" rx="2" fill="#1d4ed8" />
+              <text x="40" y="77" text-anchor="middle" class="fill-white text-[5px] font-medium">22</text>
+              <rect x="52" y="70" width="16" height="10" rx="2" fill="#3b82f6" />
+              <text x="60" y="77" text-anchor="middle" class="fill-white text-[5px] font-medium">23</text>
+              <rect x="72" y="70" width="16" height="10" rx="2" fill="#60a5fa" />
+              <text x="80" y="77" text-anchor="middle" class="fill-gray-600 text-[5px]">24</text>
+              <rect x="92" y="70" width="16" height="10" rx="2" fill="#93c5fd" />
+              <text x="100" y="77" text-anchor="middle" class="fill-gray-600 text-[5px]">25</text>
+              <rect x="112" y="70" width="16" height="10" rx="2" fill="#dbeafe" />
+              <text x="120" y="77" text-anchor="middle" class="fill-gray-600 text-[5px]">26</text>
+              <rect x="132" y="70" width="16" height="10" rx="2" fill="#f3f4f6" />
+              <text x="140" y="77" text-anchor="middle" class="fill-gray-600 text-[5px]">27</text>
+              <rect x="12" y="84" width="16" height="10" rx="2" fill="#1d4ed8" />
+              <text x="20" y="91" text-anchor="middle" class="fill-white text-[5px] font-medium">28</text>
+              <rect x="32" y="84" width="16" height="10" rx="2" fill="#3b82f6" />
+              <text x="40" y="91" text-anchor="middle" class="fill-white text-[5px] font-medium">29</text>
+              <rect x="52" y="84" width="16" height="10" rx="2" fill="#60a5fa" />
+              <text x="60" y="91" text-anchor="middle" class="fill-gray-600 text-[5px]">30</text>
+              <rect x="72" y="84" width="16" height="10" rx="2" fill="#93c5fd" />
+              <text x="80" y="91" text-anchor="middle" class="fill-gray-600 text-[5px]">31</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Correlation heatmap -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Correlation heatmap</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Correlation matrix heatmap">
+              <text x="48" y="13" text-anchor="middle" class="fill-gray-500 text-[5.5px]">A</text>
+              <text x="64" y="13" text-anchor="middle" class="fill-gray-500 text-[5.5px]">B</text>
+              <text x="80" y="13" text-anchor="middle" class="fill-gray-500 text-[5.5px]">C</text>
+              <text x="96" y="13" text-anchor="middle" class="fill-gray-500 text-[5.5px]">D</text>
+              <text x="112" y="13" text-anchor="middle" class="fill-gray-500 text-[5.5px]">E</text>
+              <text x="36" y="28" text-anchor="end" class="fill-gray-500 text-[5.5px]">A</text>
+              <text x="36" y="44" text-anchor="end" class="fill-gray-500 text-[5.5px]">B</text>
+              <text x="36" y="60" text-anchor="end" class="fill-gray-500 text-[5.5px]">C</text>
+              <text x="36" y="76" text-anchor="end" class="fill-gray-500 text-[5.5px]">D</text>
+              <text x="36" y="92" text-anchor="end" class="fill-gray-500 text-[5.5px]">E</text>
+              <rect x="41" y="18" width="14" height="14" rx="2" fill="#1d4ed8" />
+              <text x="48" y="26.7" text-anchor="middle" fill="#ffffff" font-size="4.6">1.0</text>
+              <rect x="57" y="18" width="14" height="14" rx="2" fill="#1d4ed8" />
+              <text x="64" y="26.7" text-anchor="middle" fill="#ffffff" font-size="4.6">0.8</text>
+              <rect x="73" y="18" width="14" height="14" rx="2" fill="#bfdbfe" />
+              <text x="80" y="26.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.2</text>
+              <rect x="89" y="18" width="14" height="14" rx="2" fill="#fecaca" />
+              <text x="96" y="26.7" text-anchor="middle" fill="#7f1d1d" font-size="4.6">-0.4</text>
+              <rect x="105" y="18" width="14" height="14" rx="2" fill="#bfdbfe" />
+              <text x="112" y="26.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.1</text>
+              <rect x="41" y="34" width="14" height="14" rx="2" fill="#1d4ed8" />
+              <text x="48" y="42.7" text-anchor="middle" fill="#ffffff" font-size="4.6">0.8</text>
+              <rect x="57" y="34" width="14" height="14" rx="2" fill="#1d4ed8" />
+              <text x="64" y="42.7" text-anchor="middle" fill="#ffffff" font-size="4.6">1.0</text>
+              <rect x="73" y="34" width="14" height="14" rx="2" fill="#60a5fa" />
+              <text x="80" y="42.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.5</text>
+              <rect x="89" y="34" width="14" height="14" rx="2" fill="#fecaca" />
+              <text x="96" y="42.7" text-anchor="middle" fill="#7f1d1d" font-size="4.6">-0.2</text>
+              <rect x="105" y="34" width="14" height="14" rx="2" fill="#60a5fa" />
+              <text x="112" y="42.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.3</text>
+              <rect x="41" y="50" width="14" height="14" rx="2" fill="#bfdbfe" />
+              <text x="48" y="58.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.2</text>
+              <rect x="57" y="50" width="14" height="14" rx="2" fill="#60a5fa" />
+              <text x="64" y="58.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.5</text>
+              <rect x="73" y="50" width="14" height="14" rx="2" fill="#1d4ed8" />
+              <text x="80" y="58.7" text-anchor="middle" fill="#ffffff" font-size="4.6">1.0</text>
+              <rect x="89" y="50" width="14" height="14" rx="2" fill="#bfdbfe" />
+              <text x="96" y="58.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.1</text>
+              <rect x="105" y="50" width="14" height="14" rx="2" fill="#ef4444" />
+              <text x="112" y="58.7" text-anchor="middle" fill="#ffffff" font-size="4.6">-0.6</text>
+              <rect x="41" y="66" width="14" height="14" rx="2" fill="#fecaca" />
+              <text x="48" y="74.7" text-anchor="middle" fill="#7f1d1d" font-size="4.6">-0.4</text>
+              <rect x="57" y="66" width="14" height="14" rx="2" fill="#fecaca" />
+              <text x="64" y="74.7" text-anchor="middle" fill="#7f1d1d" font-size="4.6">-0.2</text>
+              <rect x="73" y="66" width="14" height="14" rx="2" fill="#bfdbfe" />
+              <text x="80" y="74.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.1</text>
+              <rect x="89" y="66" width="14" height="14" rx="2" fill="#1d4ed8" />
+              <text x="96" y="74.7" text-anchor="middle" fill="#ffffff" font-size="4.6">1.0</text>
+              <rect x="105" y="66" width="14" height="14" rx="2" fill="#60a5fa" />
+              <text x="112" y="74.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.4</text>
+              <rect x="41" y="82" width="14" height="14" rx="2" fill="#bfdbfe" />
+              <text x="48" y="90.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.1</text>
+              <rect x="57" y="82" width="14" height="14" rx="2" fill="#60a5fa" />
+              <text x="64" y="90.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.3</text>
+              <rect x="73" y="82" width="14" height="14" rx="2" fill="#ef4444" />
+              <text x="80" y="90.7" text-anchor="middle" fill="#ffffff" font-size="4.6">-0.6</text>
+              <rect x="89" y="82" width="14" height="14" rx="2" fill="#60a5fa" />
+              <text x="96" y="90.7" text-anchor="middle" fill="#1e3a8a" font-size="4.6">0.4</text>
+              <rect x="105" y="82" width="14" height="14" rx="2" fill="#1d4ed8" />
+              <text x="112" y="90.7" text-anchor="middle" fill="#ffffff" font-size="4.6">1.0</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Hourly activity heatmap -->
+        <article class="flex h-full flex-col rounded-lg border border-gray-200 bg-white p-4 shadow-sm">
+          <h2 class="mb-3 text-sm font-semibold text-gray-900">Hourly activity heatmap</h2>
+          <div class="flex flex-1 items-center">
+            <svg viewBox="0 0 160 100" class="h-28 w-full" role="img" aria-label="Hourly activity heatmap">
+              <text x="22.5" y="14" text-anchor="middle" class="fill-gray-500 text-[5.5px]">0</text>
+              <text x="44.5" y="14" text-anchor="middle" class="fill-gray-500 text-[5.5px]">4</text>
+              <text x="66.5" y="14" text-anchor="middle" class="fill-gray-500 text-[5.5px]">8</text>
+              <text x="88.5" y="14" text-anchor="middle" class="fill-gray-500 text-[5.5px]">12</text>
+              <text x="110.5" y="14" text-anchor="middle" class="fill-gray-500 text-[5.5px]">16</text>
+              <text x="132.5" y="14" text-anchor="middle" class="fill-gray-500 text-[5.5px]">20</text>
+              <text x="9" y="28" text-anchor="middle" class="fill-gray-500 text-[5.5px]">M</text>
+              <text x="9" y="42" text-anchor="middle" class="fill-gray-500 text-[5.5px]">T</text>
+              <text x="9" y="56" text-anchor="middle" class="fill-gray-500 text-[5.5px]">W</text>
+              <text x="9" y="70" text-anchor="middle" class="fill-gray-500 text-[5.5px]">T</text>
+              <text x="9" y="84" text-anchor="middle" class="fill-gray-500 text-[5.5px]">F</text>
+              <rect x="18" y="20" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="29" y="20" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="40" y="20" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="51" y="20" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="62" y="20" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="73" y="20" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="84" y="20" width="9" height="12" rx="2" fill="#1d4ed8" />
+              <rect x="95" y="20" width="9" height="12" rx="2" fill="#1d4ed8" />
+              <rect x="106" y="20" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="117" y="20" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="128" y="20" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="139" y="20" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="18" y="34" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="29" y="34" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="40" y="34" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="51" y="34" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="62" y="34" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="73" y="34" width="9" height="12" rx="2" fill="#1d4ed8" />
+              <rect x="84" y="34" width="9" height="12" rx="2" fill="#1d4ed8" />
+              <rect x="95" y="34" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="106" y="34" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="117" y="34" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="128" y="34" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="139" y="34" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="18" y="48" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="29" y="48" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="40" y="48" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="51" y="48" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="62" y="48" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="73" y="48" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="84" y="48" width="9" height="12" rx="2" fill="#1d4ed8" />
+              <rect x="95" y="48" width="9" height="12" rx="2" fill="#1d4ed8" />
+              <rect x="106" y="48" width="9" height="12" rx="2" fill="#1d4ed8" />
+              <rect x="117" y="48" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="128" y="48" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="139" y="48" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="18" y="62" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="29" y="62" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="40" y="62" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="51" y="62" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="62" y="62" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="73" y="62" width="9" height="12" rx="2" fill="#1d4ed8" />
+              <rect x="84" y="62" width="9" height="12" rx="2" fill="#1d4ed8" />
+              <rect x="95" y="62" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="106" y="62" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="117" y="62" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="128" y="62" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="139" y="62" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="18" y="76" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="29" y="76" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="40" y="76" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="51" y="76" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="62" y="76" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="73" y="76" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="84" y="76" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="95" y="76" width="9" height="12" rx="2" fill="#60a5fa" />
+              <rect x="106" y="76" width="9" height="12" rx="2" fill="#93c5fd" />
+              <rect x="117" y="76" width="9" height="12" rx="2" fill="#dbeafe" />
+              <rect x="128" y="76" width="9" height="12" rx="2" fill="#f3f4f6" />
+              <rect x="139" y="76" width="9" height="12" rx="2" fill="#f3f4f6" />
+            </svg>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-10">
+      <header class="mb-4">
+        <h2 class="text-xl font-bold tracking-tight text-gray-900">Lucide icons</h2>
+        <p class="mt-1 text-sm text-gray-600">
+          50 commonly used icons — click an icon to copy its name.
+        </p>
+      </header>
+      <div id="icon-grid" class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5"></div>
+    </section>
+  </main>
+
+  <div id="ui-drawer-backdrop" class="fixed inset-0 z-40 hidden bg-black/40" onclick="toggleDrawer(false)"></div>
+  <aside id="ui-drawer"
+    class="fixed right-0 top-0 z-50 h-full w-64 translate-x-full bg-white p-5 shadow-xl transition-transform duration-700 ease-in-out"
+    aria-label="Sidebar drawer">
+    <div class="flex items-center justify-between">
+      <h3 class="text-sm font-semibold text-gray-900">Menu</h3>
+      <button type="button" aria-label="Close drawer" onclick="toggleDrawer(false)"
+        class="rounded-md p-1.5 text-gray-500 hover:bg-gray-100">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+    <nav class="mt-4 flex flex-col gap-1 text-sm text-gray-700">
+      <a href="#" class="rounded-md px-2 py-1.5 hover:bg-gray-100">Dashboard</a>
+      <a href="#" class="rounded-md px-2 py-1.5 hover:bg-gray-100">Projects</a>
+      <a href="#" class="rounded-md px-2 py-1.5 hover:bg-gray-100">Settings</a>
+    </nav>
+  </aside>
+
+  <div id="ui-form-drawer-backdrop" class="fixed inset-0 z-40 hidden bg-black/40" onclick="toggleFormDrawer(false)">
+  </div>
+  <aside id="ui-form-drawer"
+    class="fixed right-0 top-0 z-50 flex h-full w-[min(18rem,calc(100vw-2rem))] translate-x-full flex-col bg-white p-5 shadow-xl transition-transform"
+    aria-label="Form drawer">
+    <div class="flex items-center justify-between">
+      <h3 class="text-sm font-semibold text-gray-900">New project</h3>
+      <button type="button" aria-label="Close form drawer" onclick="toggleFormDrawer(false)"
+        class="rounded-md p-1.5 text-gray-500 hover:bg-gray-100">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+    <form class="mt-4 flex flex-1 flex-col gap-3" onsubmit="event.preventDefault(); toggleFormDrawer(false)">
+      <div>
+        <label for="ui-form-drawer-name" class="mb-1 block text-xs font-medium text-gray-700">Name</label>
+        <input id="ui-form-drawer-name" type="text" placeholder="My project"
+          class="w-full rounded-md border border-gray-300 px-3 py-1.5 text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+      </div>
+      <div>
+        <label for="ui-form-drawer-email" class="mb-1 block text-xs font-medium text-gray-700">Email</label>
+        <input id="ui-form-drawer-email" type="email" placeholder="you@example.com"
+          class="w-full rounded-md border border-gray-300 px-3 py-1.5 text-sm shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+      </div>
+      <div class="mt-auto flex justify-end gap-2 pt-2">
+        <button type="button" onclick="toggleFormDrawer(false)"
+          class="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-50">
+          Cancel
+        </button>
+        <button type="submit"
+          class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-indigo-500">
+          Save
+        </button>
+      </div>
+    </form>
+  </aside>
+
+  <div id="ui-cart-backdrop" class="fixed inset-0 z-40 hidden bg-black/40" onclick="toggleCartDrawer(false)"></div>
+  <aside id="ui-cart-drawer"
+    class="fixed right-0 top-0 z-50 flex h-full w-[min(18rem,calc(100vw-2rem))] translate-x-full flex-col bg-white p-5 shadow-xl transition-transform"
+    aria-label="Shopping cart">
+    <div class="flex items-center justify-between">
+      <h3 class="text-sm font-semibold text-gray-900">Your cart</h3>
+      <button type="button" aria-label="Close cart" onclick="toggleCartDrawer(false)"
+        class="rounded-md p-1.5 text-gray-500 hover:bg-gray-100">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+    <ul class="mt-4 flex-1 space-y-3 text-xs">
+      <li class="flex items-center gap-3">
+        <span
+          class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-indigo-100 text-[10px] font-semibold text-indigo-700">P1</span>
+        <span class="flex-1">
+          <span class="block font-medium text-gray-900">Starter kit</span>
+          <span class="text-[11px] text-gray-500">1 × $24.00</span>
+        </span>
+        <span class="font-medium text-gray-900">$24.00</span>
+      </li>
+      <li class="flex items-center gap-3">
+        <span
+          class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-emerald-100 text-[10px] font-semibold text-emerald-700">P2</span>
+        <span class="flex-1">
+          <span class="block font-medium text-gray-900">Pro license</span>
+          <span class="text-[11px] text-gray-500">1 × $36.00</span>
+        </span>
+        <span class="font-medium text-gray-900">$36.00</span>
+      </li>
+    </ul>
+    <div class="border-t border-gray-200 pt-3">
+      <div class="flex items-center justify-between text-sm font-semibold text-gray-900">
+        <span>Subtotal</span>
+        <span>$60.00</span>
+      </div>
+      <button type="button" onclick="toggleCartDrawer(false)"
+        class="mt-3 w-full rounded-md bg-indigo-600 px-3 py-2 text-xs font-medium text-white hover:bg-indigo-500">
+        Checkout
+      </button>
+    </div>
+  </aside>
+
+  <div id="ui-sheet-backdrop" class="fixed inset-0 z-40 hidden bg-black/40" onclick="toggleSheet(false)"></div>
+  <aside id="ui-sheet"
+    class="fixed inset-x-0 bottom-0 z-50 translate-y-full rounded-t-2xl bg-white p-5 shadow-xl transition-transform"
+    aria-label="Bottom sheet">
+    <div class="mx-auto mb-3 h-1 w-10 rounded-full bg-gray-300"></div>
+    <h3 class="text-sm font-semibold text-gray-900">Share</h3>
+    <p class="mt-1 text-xs text-gray-600">Choose how you want to share this page.</p>
+    <div class="mt-4 flex gap-2">
+      <button type="button" onclick="toggleSheet(false)"
+        class="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-50">
+        Copy link
+      </button>
+      <button type="button" onclick="toggleSheet(false)"
+        class="rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-indigo-500">
+        Close
+      </button>
+    </div>
+  </aside>
+
+  <dialog id="ui-command"
+    class="w-[min(24rem,calc(100vw-2rem))] rounded-lg border-0 bg-white p-0 shadow-xl backdrop:bg-black/45"
+    aria-label="Command palette">
+    <div class="flex items-center gap-2 border-b border-gray-200 px-3 py-2.5">
+      <svg class="h-4 w-4 text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        aria-hidden="true">
+        <circle cx="11" cy="11" r="7" />
+        <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+      </svg>
+      <input id="ui-command-input" type="search" placeholder="Type a command..."
+        class="w-full text-sm focus:outline-none" />
+      <kbd class="rounded border border-gray-200 bg-gray-50 px-1 font-sans text-[10px] text-gray-500">Esc</kbd>
+    </div>
+    <div class="p-2 text-xs">
+      <p class="px-2 py-1 text-[10px] font-semibold uppercase tracking-wide text-gray-400">Suggestions</p>
+      <button type="button"
+        class="flex w-full items-center justify-between rounded px-2 py-1.5 text-left text-gray-700 hover:bg-gray-100">
+        Go to Projects <span class="text-[10px] text-gray-400">G then P</span>
+      </button>
+      <button type="button"
+        class="flex w-full items-center justify-between rounded px-2 py-1.5 text-left text-gray-700 hover:bg-gray-100">
+        Create new project <span class="text-[10px] text-gray-400">N</span>
+      </button>
+      <button type="button"
+        class="flex w-full items-center justify-between rounded px-2 py-1.5 text-left text-gray-700 hover:bg-gray-100">
+        Open settings <span class="text-[10px] text-gray-400">⌘,</span>
+      </button>
+    </div>
+  </dialog>
+
+  <dialog id="ui-modal"
+    class="w-[min(22rem,calc(100vw-2rem))] rounded-lg border-0 bg-white p-0 shadow-xl backdrop:bg-black/45"
+    aria-labelledby="ui-modal-title">
+    <div class="p-5">
+      <h3 id="ui-modal-title" class="text-base font-semibold text-gray-900">Confirm action</h3>
+      <p class="mt-2 text-sm text-gray-600">
+        Are you sure you want to continue? This action cannot be undone.
+      </p>
+      <div class="mt-5 flex justify-end gap-2">
+        <button type="button" onclick="document.getElementById('ui-modal').close()"
+          class="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-50">
+          Cancel
+        </button>
+        <button type="button" onclick="document.getElementById('ui-modal').close()"
+          class="rounded-md bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-indigo-500">
+          Confirm
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="ui-modal-popup"
+    class="w-[min(22rem,calc(100vw-2rem))] rounded-xl border-0 bg-white p-0 shadow-xl backdrop:bg-black/45"
+    aria-labelledby="ui-modal-popup-title">
+    <div class="p-5">
+      <div class="flex items-start justify-between">
+        <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-indigo-100 text-indigo-600">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M12 3l1.9 5.6L20 10l-5.6 1.9L12 18l-1.9-6.1L4 10l6.1-1.4L12 3z" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </span>
+        <button type="button" aria-label="Close popup" onclick="document.getElementById('ui-modal-popup').close()"
+          class="rounded-md p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <h3 id="ui-modal-popup-title" class="mt-3 text-base font-semibold text-gray-900">Welcome to Pro</h3>
+      <p class="mt-1.5 text-sm text-gray-600">
+        Unlock unlimited projects, advanced charts, and priority support.
+      </p>
+      <div class="mt-5 flex justify-end gap-2">
+        <button type="button" onclick="document.getElementById('ui-modal-popup').close()"
+          class="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-50">
+          Maybe later
+        </button>
+        <button type="button" onclick="document.getElementById('ui-modal-popup').close()"
+          class="rounded-md bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-indigo-500">
+          Upgrade
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="ui-alert-dialog"
+    class="w-[min(20rem,calc(100vw-2rem))] rounded-lg border-0 bg-white p-0 shadow-xl backdrop:bg-black/45"
+    aria-labelledby="ui-alert-title">
+    <div class="p-5">
+      <div class="flex items-start gap-3">
+        <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-red-100 text-red-600">
+          <svg class="h-4.5 w-4.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <div>
+          <h3 id="ui-alert-title" class="text-base font-semibold text-gray-900">Delete project?</h3>
+          <p class="mt-1 text-sm text-gray-600">This will permanently remove the project and its files.</p>
+        </div>
+      </div>
+      <div class="mt-5 flex justify-end gap-2">
+        <button type="button" onclick="document.getElementById('ui-alert-dialog').close()"
+          class="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-50">
+          Cancel
+        </button>
+        <button type="button" onclick="document.getElementById('ui-alert-dialog').close()"
+          class="rounded-md bg-red-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-red-500">
+          Delete
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="ui-lightbox"
+    class="max-h-none w-full max-w-3xl border-0 bg-transparent p-0 shadow-none backdrop:bg-black/80"
+    aria-label="Image viewer">
+    <div class="relative overflow-hidden rounded-xl bg-gray-900 shadow-2xl">
+      <svg viewBox="0 0 640 360" class="block h-auto w-full" role="img" aria-label="Mountain landscape illustration">
+        <defs>
+          <linearGradient id="lb-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#312e81" />
+            <stop offset="55%" stop-color="#818cf8" />
+            <stop offset="100%" stop-color="#fbbf24" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="360" fill="url(#lb-sky)" />
+        <circle cx="470" cy="120" r="42" fill="#fde68a" />
+        <path d="M0 300 L130 180 L250 280 L350 190 L480 300 L640 170 L640 360 L0 360 Z" fill="#1e1b4b" />
+        <path d="M0 330 L110 250 L230 330 L360 240 L500 330 L640 250 L640 360 L0 360 Z" fill="#312e81" />
+        <path d="M0 360 L160 300 L300 350 L440 290 L640 340 L640 360 Z" fill="#0f172a" />
+      </svg>
+      <button type="button" aria-label="Close image viewer" onclick="document.getElementById('ui-lightbox').close()"
+        class="absolute right-3 top-3 rounded-full bg-black/50 p-2 text-white hover:bg-black/70">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+      <p
+        class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent px-4 py-3 text-xs font-medium text-white">
+        Mountain sunrise — sample image
+      </p>
+    </div>
+  </dialog>
+
+  <div id="ui-cookie-banner"
+    class="fixed inset-x-3 bottom-3 z-50 hidden items-center justify-between gap-3 rounded-lg border border-gray-200 bg-white p-4 shadow-xl sm:left-auto sm:right-4 sm:w-80"
+    role="dialog" aria-label="Cookie consent">
+    <p class="text-xs text-gray-600">
+      We use cookies to improve your experience.
+      <a href="#" class="font-medium text-indigo-600 hover:underline">Learn more</a>
+    </p>
+    <div class="flex shrink-0 gap-1.5">
+      <button type="button" onclick="toggleCookieBanner(false)"
+        class="rounded-md border border-gray-300 bg-white px-2.5 py-1 text-[11px] font-medium text-gray-700 hover:bg-gray-50">
+        Reject
+      </button>
+      <button type="button" onclick="toggleCookieBanner(false)"
+        class="rounded-md bg-indigo-600 px-2.5 py-1 text-[11px] font-medium text-white hover:bg-indigo-500">
+        Accept
+      </button>
+    </div>
+  </div>
+
+  <div id="ui-toast" role="status" aria-live="polite"
+    class="pointer-events-none fixed bottom-4 right-4 z-50 translate-y-2 rounded-md bg-gray-900 px-4 py-2.5 text-sm text-white opacity-0 shadow-lg transition">
+    Changes saved successfully.
+  </div>
+
+  <script src="https://unpkg.com/lucide@1.95.0/dist/umd/lucide.min.js"></script>
+  <script>
+    let toastTimer;
+    function showToast() {
+      const toast = document.getElementById("ui-toast");
+      toast.classList.remove("opacity-0", "translate-y-2");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-2");
+      }, 2500);
+    }
+
+    document.querySelectorAll("[data-tabs]").forEach((tabs) => {
+      const buttons = tabs.querySelectorAll(".tab-btn");
+      const panels = tabs.querySelectorAll("[data-panel]");
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          buttons.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute("aria-selected", String(active));
+            b.classList.toggle("border-indigo-600", active);
+            b.classList.toggle("text-indigo-600", active);
+            b.classList.toggle("border-transparent", !active);
+            b.classList.toggle("text-gray-500", !active);
+          });
+          panels.forEach((panel) => {
+            panel.classList.toggle("hidden", panel.dataset.panel !== btn.dataset.tab);
+          });
+        });
+      });
+    });
+
+    function closeMenus(except) {
+      document.querySelectorAll("[data-menu]").forEach((menu) => {
+        if (menu === except) return;
+        menu.classList.add("hidden");
+        const toggle = document.querySelector(`[data-menu-toggle="${menu.id}"]`);
+        if (toggle) toggle.setAttribute("aria-expanded", "false");
+      });
+    }
+
+    document.querySelectorAll("[data-menu-toggle]").forEach((btn) => {
+      btn.addEventListener("click", (event) => {
+        event.stopPropagation();
+        const menu = document.getElementById(btn.dataset.menuToggle);
+        if (!menu) return;
+        const willOpen = menu.classList.contains("hidden");
+        closeMenus(menu);
+        menu.classList.toggle("hidden", !willOpen);
+        btn.setAttribute("aria-expanded", String(willOpen));
+      });
+    });
+
+    document.addEventListener("click", (event) => {
+      if (event.target.closest("[data-menu]")) return;
+      closeMenus();
+    });
+
+    document.querySelectorAll("[data-segment-group]").forEach((group) => {
+      const buttons = group.querySelectorAll("[data-segment]");
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          buttons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle("bg-white", active);
+            b.classList.toggle("text-gray-900", active);
+            b.classList.toggle("shadow-sm", active);
+            b.classList.toggle("text-gray-600", !active);
+          });
+        });
+      });
+    });
+
+    function stepNumber(btn, delta) {
+      const input = btn.parentElement.querySelector("input");
+      if (!input) return;
+      const min = Number(input.min) || 1;
+      const max = Number(input.max) || 99;
+      const next = Math.min(max, Math.max(min, (Number(input.value) || 0) + delta));
+      input.value = String(next);
+    }
+
+    function toggleDrawer(open) {
+      const drawer = document.getElementById("ui-drawer");
+      const backdrop = document.getElementById("ui-drawer-backdrop");
+      drawer.classList.toggle("translate-x-full", !open);
+      backdrop.classList.toggle("hidden", !open);
+    }
+
+    function toggleFormDrawer(open) {
+      const drawer = document.getElementById("ui-form-drawer");
+      const backdrop = document.getElementById("ui-form-drawer-backdrop");
+      drawer.classList.toggle("translate-x-full", !open);
+      backdrop.classList.toggle("hidden", !open);
+    }
+
+    function toggleCartDrawer(open) {
+      const drawer = document.getElementById("ui-cart-drawer");
+      const backdrop = document.getElementById("ui-cart-backdrop");
+      drawer.classList.toggle("translate-x-full", !open);
+      backdrop.classList.toggle("hidden", !open);
+    }
+
+    function toggleCookieBanner(show) {
+      const banner = document.getElementById("ui-cookie-banner");
+      banner.classList.toggle("hidden", !show);
+      banner.classList.toggle("flex", show);
+    }
+
+    function togglePassword(btn) {
+      const input = btn.parentElement.querySelector("input");
+      if (!input) return;
+      const showing = input.type === "text";
+      input.type = showing ? "password" : "text";
+      btn.textContent = showing ? "Show" : "Hide";
+      btn.setAttribute("aria-label", showing ? "Show password" : "Hide password");
+    }
+
+    function setRating(btn) {
+      const wrap = btn.closest("[data-rating]");
+      if (!wrap) return;
+      const buttons = [...wrap.querySelectorAll("button")];
+      const index = buttons.indexOf(btn);
+      buttons.forEach((b, i) => {
+        b.classList.toggle("text-amber-400", i <= index);
+        b.classList.toggle("text-gray-300", i > index);
+      });
+      const label = wrap.parentElement.querySelector("p");
+      if (label) label.textContent = `${(index + 1).toFixed(1)} out of 5`;
+    }
+
+    function otpNext(input) {
+      input.value = input.value.replace(/\D/g, "").slice(0, 1);
+      if (input.value && input.nextElementSibling) input.nextElementSibling.focus();
+    }
+
+    function copyDemo(btn) {
+      const code = btn.parentElement.querySelector("code");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code ? code.textContent : "").catch(() => { });
+      }
+      const original = btn.textContent;
+      btn.textContent = "Copied!";
+      btn.classList.add("text-green-700");
+      clearTimeout(btn._copyTimer);
+      btn._copyTimer = setTimeout(() => {
+        btn.textContent = original;
+        btn.classList.remove("text-green-700");
+      }, 1500);
+    }
+
+    function showContextMenu(event, el) {
+      event.preventDefault();
+      event.stopPropagation();
+      const menu = el.querySelector("[data-menu]");
+      if (!menu) return;
+      closeMenus(menu);
+      const rect = el.getBoundingClientRect();
+      const x = Math.min(Math.max(0, event.clientX - rect.left), Math.max(0, rect.width - 120));
+      const y = event.clientY - rect.top;
+      menu.style.left = `${x}px`;
+      menu.style.top = `${y}px`;
+      menu.classList.remove("hidden");
+    }
+
+    function toggleSheet(open) {
+      const sheet = document.getElementById("ui-sheet");
+      const backdrop = document.getElementById("ui-sheet-backdrop");
+      sheet.classList.toggle("translate-y-full", !open);
+      backdrop.classList.toggle("hidden", !open);
+    }
+
+    function openCommand() {
+      const dialog = document.getElementById("ui-command");
+      dialog.showModal();
+      const input = document.getElementById("ui-command-input");
+      if (input) {
+        input.value = "";
+        setTimeout(() => input.focus(), 0);
+      }
+    }
+
+    function carouselStep(btn, dir) {
+      const wrap = btn.closest("[data-carousel]");
+      if (!wrap) return;
+      const slides = [...wrap.querySelectorAll("[data-slide]")];
+      const dots = [...wrap.querySelectorAll("[data-dot]")];
+      let index = Number(wrap.dataset.index) || 0;
+      index = (index + dir + slides.length) % slides.length;
+      wrap.dataset.index = String(index);
+      slides.forEach((slide, i) => {
+        slide.classList.toggle("hidden", i !== index);
+        slide.classList.toggle("flex", i === index);
+      });
+      dots.forEach((dot, i) => {
+        dot.classList.toggle("bg-indigo-600", i === index);
+        dot.classList.toggle("bg-gray-300", i !== index);
+      });
+    }
+
+    document.querySelectorAll("[data-button-group]").forEach((group) => {
+      const buttons = [...group.querySelectorAll("button")];
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          buttons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle("bg-indigo-600", active);
+            b.classList.toggle("text-white", active);
+            b.classList.toggle("bg-white", !active);
+            b.classList.toggle("text-gray-700", !active);
+          });
+        });
+      });
+    });
+
+    const lucideIconNames = [
+      "home",
+      "search",
+      "menu",
+      "x",
+      "user",
+      "users",
+      "settings",
+      "bell",
+      "mail",
+      "calendar",
+      "clock",
+      "heart",
+      "star",
+      "bookmark",
+      "share-2",
+      "copy",
+      "check",
+      "plus",
+      "minus",
+      "trash-2",
+      "pencil",
+      "download",
+      "upload",
+      "cloud",
+      "folder",
+      "file-text",
+      "image",
+      "camera",
+      "video",
+      "music",
+      "play",
+      "pause",
+      "lock",
+      "eye",
+      "eye-off",
+      "filter",
+      "list",
+      "layout-grid",
+      "arrow-right",
+      "arrow-left",
+      "chevron-down",
+      "chevron-right",
+      "external-link",
+      "link",
+      "refresh-cw",
+      "info",
+      "triangle-alert",
+      "circle-check",
+      "message-square",
+      "shopping-cart",
+    ];
+
+    const iconGrid = document.getElementById("icon-grid");
+    if (iconGrid) {
+      iconGrid.innerHTML = lucideIconNames
+        .map(
+          (name) =>
+            `<button type="button" class="icon-btn flex items-center gap-2.5 rounded-lg border border-gray-200 bg-white px-3 py-2.5 text-left text-gray-700 shadow-sm transition hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500" data-icon="${name}" onclick="copyIconName(this)">` +
+            `<i data-lucide="${name}"></i>` +
+            `<span class="truncate text-xs font-medium">${name}</span>` +
+            `</button>`,
+        )
+        .join("");
+    }
+
+    function copyIconName(btn) {
+      const name = btn.dataset.icon || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(name).catch(() => { });
+      }
+      const label = btn.querySelector("span");
+      if (!label) return;
+      if (!label.dataset.label) label.dataset.label = label.textContent;
+      label.textContent = "Copied!";
+      clearTimeout(btn._iconTimer);
+      btn._iconTimer = setTimeout(() => {
+        label.textContent = label.dataset.label;
+      }, 1200);
+    }
+
+    if (window.lucide && typeof lucide.createIcons === "function") {
+      lucide.createIcons();
+    }
+  </script>
+</body>
+
+</html>
